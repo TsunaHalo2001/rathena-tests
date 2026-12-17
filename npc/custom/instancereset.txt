@@ -1,12 +1,335 @@
-prontera,154,177,5	script	Instance Reset	811,{
-	set .@ins_sara_time,checkquest(15002,PLAYTIME);
-	set .@ins_sara_time2,checkquest(15003,PLAYTIME);
-	set .@ins_maze_time,checkquest(7211,PLAYTIME);
-	if (.@ins_sara_time == 0 || .@ins_sara_time == 1 || .@ins_maze_time == 0 || .@ins_maze_time == 1) {
-		erasequest 15002;
-		erasequest 15003;
-		erasequest 7211;
+//===== rAthena Script =======================================
+//= Instance Reset NPC
+//===== Description: =========================================
+//- Resets daily and weekly/multi-day instance cooldowns
+//- (PLAYTIME quests + Endless Tower timer) for Zeny.
+//- Template NPC duplicated across major towns.
+//============================================================
+
+-	script	Instance Reset	-1,{
+	mes "[Instance Resetter]";
+	mes "I can clear your active instance cooldowns so you can re-enter them right away.";
+	mes " ";
+	mes "Single Daily: ^0055FF" + F_InsertComma(.cost_single_daily) + "z^000000";
+	mes "Single Weekly: ^0055FF" + F_InsertComma(.cost_single_weekly) + "z^000000";
+	mes "All Daily: ^0055FF" + F_InsertComma(.cost_all_daily) + "z^000000";
+	mes "Full Reset (Daily + Weekly): ^0055FF" + F_InsertComma(.cost_all_full) + "z^000000";
+	next;
+
+	switch( select(
+		"Reset a Single Daily Instance (" + F_InsertComma(.cost_single_daily) + "z)",
+		"Reset a Single Weekly Instance (" + F_InsertComma(.cost_single_weekly) + "z)",
+		"Reset All Daily Instances (" + F_InsertComma(.cost_all_daily) + "z)",
+		"Full Reset - All Daily & Weekly (" + F_InsertComma(.cost_all_full) + "z)",
+		"Cancel"
+	) ) {
+	case 1:
+		callsub L_ResetSingle, 0;
+		break;
+	case 2:
+		callsub L_ResetSingle, 1;
+		break;
+	case 3:
+		callsub L_ResetAll, 0;
+		break;
+	case 4:
+		callsub L_ResetAll, 1;
+		break;
+	case 5:
+		mes "[Instance Resetter]";
+		mes "Come back whenever you need a reset.";
+		close;
 	}
-	mes "Swoosh! Your Instances have been reset";
+	end;
+
+//------------------------------------------------------------
+// L_ResetSingle( <type: 0 = daily, 1 = weekly> )
+//------------------------------------------------------------
+L_ResetSingle:
+	.@is_weekly = getarg(0);
+	if (.@is_weekly) {
+		.@size = getarraysize(.weekly_name$);
+		.@cost = .cost_single_weekly;
+	} else {
+		.@size = getarraysize(.daily_name$);
+		.@cost = .cost_single_daily;
+	}
+
+	.@menu$ = "";
+	for (.@i = 0; .@i < .@size; .@i++) {
+		if (.@is_weekly) {
+			.@name$ = .weekly_name$[.@i];
+			.@qstr$ = .weekly_quests$[.@i];
+			.@is_et = (.@name$ == "Endless Tower");
+		} else {
+			.@name$ = .daily_name$[.@i];
+			.@qstr$ = .daily_quests$[.@i];
+			.@is_et = 0;
+		}
+		.@on_cd = callsub(S_HasCooldown, .@qstr$, .@is_et);
+		if (.@on_cd)
+			.@menu$ += "^FF0000[On Cooldown]^000000 " + .@name$ + ":";
+		else
+			.@menu$ += "^00AA00[Ready]^000000 " + .@name$ + ":";
+	}
+	.@menu$ += "Cancel";
+
+	.@sel = select(.@menu$) - 1;
+	if (.@sel >= .@size)
+		close;
+
+	if (.@is_weekly) {
+		.@name$ = .weekly_name$[.@sel];
+		.@qstr$ = .weekly_quests$[.@sel];
+		.@is_et = (.@name$ == "Endless Tower");
+	} else {
+		.@name$ = .daily_name$[.@sel];
+		.@qstr$ = .daily_quests$[.@sel];
+		.@is_et = 0;
+	}
+
+	if (!callsub(S_HasCooldown, .@qstr$, .@is_et)) {
+		mes "[Instance Resetter]";
+		mes "^00AA00" + .@name$ + "^000000 has no active cooldown to reset.";
+		close;
+	}
+
+	if (Zeny < .@cost) {
+		mes "[Instance Resetter]";
+		mes "You need ^FF0000" + F_InsertComma(.@cost) + " Zeny^000000 to reset ^0055FF" + .@name$ + "^000000.";
+		close;
+	}
+
+	mes "[Instance Resetter]";
+	mes "Reset ^0055FF" + .@name$ + "^000000 for ^0055FF" + F_InsertComma(.@cost) + " Zeny^000000?";
+	next;
+	if (select("Yes, reset it.", "No.") == 2)
+		close;
+
+	if (Zeny < .@cost) {
+		mes "[Instance Resetter]";
+		mes "You do not have enough Zeny.";
+		close;
+	}
+	Zeny -= .@cost;
+	callsub S_ClearCooldown, .@qstr$, .@is_et;
+	specialeffect2 EF_RECOVERY;
+	mes "[Instance Resetter]";
+	mes "Swoosh! Your ^0055FF" + .@name$ + "^000000 cooldown has been reset.";
 	close;
+
+//------------------------------------------------------------
+// L_ResetAll( <include_weekly: 0 = daily only, 1 = full> )
+//------------------------------------------------------------
+L_ResetAll:
+	.@include_weekly = getarg(0);
+	.@cost = (.@include_weekly) ? .cost_all_full : .cost_all_daily;
+
+	.@count = 0;
+	.@d_size = getarraysize(.daily_name$);
+	for (.@i = 0; .@i < .@d_size; .@i++) {
+		if (callsub(S_HasCooldown, .daily_quests$[.@i], 0))
+			.@count++;
+	}
+	if (.@include_weekly) {
+		.@w_size = getarraysize(.weekly_name$);
+		for (.@i = 0; .@i < .@w_size; .@i++) {
+			.@is_et = (.weekly_name$[.@i] == "Endless Tower");
+			if (callsub(S_HasCooldown, .weekly_quests$[.@i], .@is_et))
+				.@count++;
+		}
+	}
+
+	if (.@count == 0) {
+		mes "[Instance Resetter]";
+		mes "You have no active " + ((.@include_weekly) ? "instance" : "daily instance") + " cooldowns to reset.";
+		close;
+	}
+
+	if (Zeny < .@cost) {
+		mes "[Instance Resetter]";
+		mes "You have ^0055FF" + .@count + "^000000 active cooldown(s), but you need ^FF0000" + F_InsertComma(.@cost) + " Zeny^000000.";
+		close;
+	}
+
+	mes "[Instance Resetter]";
+	mes "You currently have ^0055FF" + .@count + "^000000 active cooldown(s).";
+	mes "Reset all of them for ^0055FF" + F_InsertComma(.@cost) + " Zeny^000000?";
+	next;
+	if (select("Yes, reset all.", "No.") == 2)
+		close;
+
+	if (Zeny < .@cost) {
+		mes "[Instance Resetter]";
+		mes "You do not have enough Zeny.";
+		close;
+	}
+	Zeny -= .@cost;
+	for (.@i = 0; .@i < .@d_size; .@i++)
+		callsub S_ClearCooldown, .daily_quests$[.@i], 0;
+	if (.@include_weekly) {
+		for (.@i = 0; .@i < .@w_size; .@i++) {
+			.@is_et = (.weekly_name$[.@i] == "Endless Tower");
+			callsub S_ClearCooldown, .weekly_quests$[.@i], .@is_et;
+		}
+	}
+	specialeffect2 EF_RECOVERY;
+	mes "[Instance Resetter]";
+	mes "Swoosh! All selected instance cooldowns have been reset.";
+	close;
+
+//------------------------------------------------------------
+// Helpers: S_HasCooldown( <"q1:q2:...">, <is_etower> ) -> 0|1
+//------------------------------------------------------------
+S_HasCooldown:
+	.@qstr$ = getarg(0);
+	.@is_et = getarg(1);
+	explode(.@qids$, .@qstr$, ":");
+	.@len = getarraysize(.@qids$);
+	for (.@k = 0; .@k < .@len; .@k++) {
+		.@qid = atoi(.@qids$[.@k]);
+		if (isbegin_quest(.@qid) == 1)
+			return 1;
+	}
+	if (.@is_et && etower_timer > 0 && gettimetick(2) < etower_timer + 604800)
+		return 1;
+	return 0;
+
+//------------------------------------------------------------
+// Helpers: S_ClearCooldown( <"q1:q2:...">, <is_etower> )
+//------------------------------------------------------------
+S_ClearCooldown:
+	.@qstr$ = getarg(0);
+	.@is_et = getarg(1);
+	explode(.@qids$, .@qstr$, ":");
+	.@len = getarraysize(.@qids$);
+	for (.@k = 0; .@k < .@len; .@k++) {
+		.@qid = atoi(.@qids$[.@k]);
+		if (isbegin_quest(.@qid) == 1)
+			erasequest .@qid;
+	}
+	if (.@is_et) {
+		etower_timer = 0;
+		etower_partyid = 0;
+	}
+	return;
+
+OnInit:
+	// Zeny costs
+	.cost_single_daily  = 100000;
+	.cost_single_weekly = 500000;
+	.cost_all_daily     = 500000;
+	.cost_all_full      = 1000000;
+
+	// Daily / Short-cooldown instances (PLAYTIME quest IDs only)
+	setarray .daily_name$[0],
+		"Airship Assault",
+		"Buwaya Cave",
+		"Central Laboratory",
+		"Charleston Crisis",
+		"Cor Operation",
+		"Devil's Tower",
+		"Edda: Half Moon in the Daylight",
+		"Faceworm's Nest",
+		"Friday Dungeon",
+		"Geffen Magic Tournament",
+		"Ghost Palace",
+		"Hazy Forest",
+		"Heart Hunter War Base",
+		"Hidden Garden",
+		"Horror Toy Factory",
+		"Infinite Space",
+		"Isle of Bios",
+		"Last Room",
+		"Lost Farm",
+		"Malangdo Culvert (Daily)",
+		"Morse's Cave",
+		"Nightmarish Jitterbug",
+		"Octopus Cave",
+		"Old Glast Heim",
+		"Orc's Memory",
+		"Poring Village",
+		"Sanctuary Purification (Wolves)",
+		"Sara's Memory",
+		"Sealed Shrine",
+		"Temple of Demon God",
+		"Villa of Deception",
+		"Water Garden",
+		"Weekend Dungeon";
+
+	setarray .daily_quests$[0],
+		"15050:15051",
+		"4229",
+		"12347",
+		"13185:13188",
+		"12455:16377",
+		"7568:7577",
+		"14586",
+		"12325:12326:12327:12328:12329",
+		"12379",
+		"9316",
+		"1261",
+		"7211",
+		"12375",
+		"12498",
+		"12331",
+		"12365",
+		"15005:15007:15008",
+		"11379",
+		"8587",
+		"12254:12271:12272",
+		"9319",
+		"13182",
+		"4197",
+		"12317:12322",
+		"12059",
+		"12417",
+		"17527",
+		"15002:15003",
+		"3040:3041:3045",
+		"7605",
+		"12522",
+		"16439",
+		"12377:12378";
+
+	// Weekly / Multi-day instances (PLAYTIME quest IDs only)
+	setarray .weekly_name$[0],
+		"Bakonawa Lake",
+		"Bangungot Hospital",
+		"Endless Tower",
+		"Malangdo Culvert (Weekly)",
+		"Nidhoggur's Nest",
+		"Sarah and Fenrir",
+		"Sky Fortress",
+		"Wolfchev's Laboratory";
+
+	setarray .weekly_quests$[0],
+		"12278",
+		"9223:9224",
+		"60200:60201",
+		"12273:12274",
+		"3135:3136",
+		"9336",
+		"9419",
+		"5112";
+	end;
 }
+
+// Major Town Duplicates
+//============================================================
+prontera,154,177,5	duplicate(Instance Reset)	Instance Reset#prt	811
+geffen,117,72,6	duplicate(Instance Reset)	Instance Reset#gef	811
+payon,181,106,4	duplicate(Instance Reset)	Instance Reset#pay	811
+morocc,155,97,6	duplicate(Instance Reset)	Instance Reset#mor	811
+alberta,27,240,6	duplicate(Instance Reset)	Instance Reset#alb	811
+aldebaran,137,118,6	duplicate(Instance Reset)	Instance Reset#alde	811
+izlude,123,150,6	duplicate(Instance Reset)	Instance Reset#izl	811
+yuno,166,45,4	duplicate(Instance Reset)	Instance Reset#yuno	811
+lighthalzen,154,100,6	duplicate(Instance Reset)	Instance Reset#lhz	811
+rachel,127,116,6	duplicate(Instance Reset)	Instance Reset#rac	811
+veins,219,121,4	duplicate(Instance Reset)	Instance Reset#ve	811
+einbroch,59,202,6	duplicate(Instance Reset)	Instance Reset#einbr	811
+hugel,91,150,6	duplicate(Instance Reset)	Instance Reset#hug	811
+malangdo,134,114,6	duplicate(Instance Reset)	Instance Reset#mal	811
+malaya,229,204,6	duplicate(Instance Reset)	Instance Reset#ma	811
+mid_camp,205,289,6	duplicate(Instance Reset)	Instance Reset#mid	811
