@@ -1,0 +1,176 @@
+//===== rAthena Script =======================================
+//= Instance: Tourney Hall of Justice
+//===== Description: =========================================
+//- [Walkthrough conversion]
+//- Part of the Imperial Guard 4th job change quest.
+//- Two-round solo combat trial against Knight of Devotion
+//- and Knight of Armament in 1@4igd.
+//===== Changelogs: ==========================================
+//= 1.0 First version.
+//============================================================
+
+1@4igd,50,53,4	script	King's Knight#4igd	4JOB_KINGS_NIGHT,{
+	// Support re-entry directly at Round 2 if Round 1 was already cleared
+	if ('step == 0 && (isbegin_quest(3437) == 1 || isbegin_quest(3439) == 1))
+		'step = 2;
+
+	if ('step == 0) {
+		if (isbegin_quest(3436) == 1)
+			'round1_mob = 20826;	// 4JOB_ARMED_NIGHT
+		else if (isbegin_quest(3438) == 1)
+			'round1_mob = 20825;	// 4JOB_DEVOTION_NIGHT
+		else {
+			mes "[King's Knight]";
+			mes "You do not have an active trial assignment.";
+			close2;
+			warp "prt_cas",181,15;
+			end;
+		}
+
+		mes "[King's Knight]";
+		mes "Welcome to the Tourney Hall of Justice, Royal Guard.";
+		mes "Here, you will face both the Knight of Devotion and the Knight of Armament in single combat.";
+		next;
+		if ('round1_mob == 20826) {
+			mes "[King's Knight]";
+			mes "Your first opponent will be the ^0000ffKnight of Armament^000000.";
+		} else {
+			mes "[King's Knight]";
+			mes "Your first opponent will be the ^0000ffKnight of Devotion^000000.";
+		}
+		mes "Are you ready to begin Round 1?";
+		next;
+		if (select( "Begin Round 1.", "Leave the Tourney Hall." ) == 2) {
+			warp "prt_cas",181,15;
+			end;
+		}
+		'step = 1;
+		cloakonnpc instance_npcname("King's Knight#4igd");
+		if ('round1_mob == 20826)
+			cloakonnpc instance_npcname("Knight of Armament#4igd");
+		else
+			cloakonnpc instance_npcname("Knight of Devotion#4igd");
+		close2;
+		donpcevent instance_npcname("ig_trial_ctrl") + "::OnStartRound1";
+		end;
+	}
+
+	if ('step == 2) {
+		if (isbegin_quest(3436) == 1) {
+			completequest 3436;
+			setquest 3437;
+			'round2_mob = 20825;	// 4JOB_DEVOTION_NIGHT
+		} else if (isbegin_quest(3438) == 1) {
+			completequest 3438;
+			setquest 3439;
+			'round2_mob = 20826;	// 4JOB_ARMED_NIGHT
+		} else if (isbegin_quest(3437) == 1) {
+			'round2_mob = 20825;
+		} else if (isbegin_quest(3439) == 1) {
+			'round2_mob = 20826;
+		} else {
+			mes "[King's Knight]";
+			mes "Your trial progress could not be verified.";
+			close2;
+			warp "prt_cas",181,15;
+			end;
+		}
+
+		mes "[King's Knight]";
+		mes "Well fought! You have overcome your first opponent.";
+		if ('round2_mob == 20825)
+			mes "Next, you will face the ^0000ffKnight of Devotion^000000.";
+		else
+			mes "Next, you will face the ^0000ffKnight of Armament^000000.";
+		next;
+		if (select( "Begin Round 2.", "Leave the Tourney Hall." ) == 2) {
+			warp "prt_cas",181,15;
+			end;
+		}
+		'step = 3;
+		cloakonnpc instance_npcname("King's Knight#4igd");
+		if ('round2_mob == 20826)
+			cloakonnpc instance_npcname("Knight of Armament#4igd");
+		else
+			cloakonnpc instance_npcname("Knight of Devotion#4igd");
+		close2;
+		donpcevent instance_npcname("ig_trial_ctrl") + "::OnStartRound2";
+		end;
+	}
+
+	if ('step == 4) {
+		if (isbegin_quest(3437) == 1)
+			completequest 3437;
+		if (isbegin_quest(3439) == 1)
+			completequest 3439;
+
+		mes "[King's Knight]";
+		mes "Magnificent! Both knights have acknowledged your strength and resolve.";
+		next;
+		mes "[King's Knight]";
+		mes "I will return you to Prontera Castle. Speak with me there to complete your promotion to ^0000ffImperial Guard^000000.";
+		close2;
+		warp "prt_cas",181,15;
+		end;
+	}
+	end;
+
+OnInstanceInit:
+	'step = 0;
+	'round1_mob = 0;
+	'round2_mob = 0;
+	'map_4igd$ = instance_mapname("1@4igd");
+	end;
+}
+
+1@4igd,46,53,5	script	Knight of Devotion#4igd	4JOB_DEVOTION_NIGHT,{
+	mes "[Knight of Devotion]";
+	mes "Show us the strength of your conviction in the arena.";
+	close;
+}
+
+1@4igd,54,53,3	script	Knight of Armament#4igd	4JOB_ARMED_NIGHT,{
+	mes "[Knight of Armament]";
+	mes "Let us test the edge of your lance and the weight of your shield.";
+	close;
+}
+
+1@4igd,1,1,0	script	ig_trial_ctrl	-1,{
+	end;
+
+OnStartRound1:
+	if ('round1_mob == 20826) {
+		mapannounce 'map_4igd$, "Knight of Armament: Come! Show me what your lance and shield can do!", bc_map, 0xFFCC00;
+		monster 'map_4igd$,54,50,"Knight of Armament",20826,1, instance_npcname("ig_trial_ctrl") + "::OnRound1Dead";
+	} else {
+		mapannounce 'map_4igd$, "Knight of Devotion: Stand firm, Royal Guard! Let us test your resolve!", bc_map, 0xFFCC00;
+		monster 'map_4igd$,46,50,"Knight of Devotion",20825,1, instance_npcname("ig_trial_ctrl") + "::OnRound1Dead";
+	}
+	end;
+
+OnRound1Dead:
+	if ('step != 1 || mobcount('map_4igd$, instance_npcname("ig_trial_ctrl") + "::OnRound1Dead") != 0)
+		end;
+	'step = 2;
+	cloakoffnpc instance_npcname("King's Knight#4igd");
+	mapannounce 'map_4igd$, "King's Knight: Round 1 is over! Speak with me when you are ready for the next round.", bc_map, 0x00FF00;
+	end;
+
+OnStartRound2:
+	if ('round2_mob == 20826) {
+		mapannounce 'map_4igd$, "Knight of Armament: My turn! Do not hold back!", bc_map, 0xFFCC00;
+		monster 'map_4igd$,54,50,"Knight of Armament",20826,1, instance_npcname("ig_trial_ctrl") + "::OnRound2Dead";
+	} else {
+		mapannounce 'map_4igd$, "Knight of Devotion: Face my shield and faith in Round 2!", bc_map, 0xFFCC00;
+		monster 'map_4igd$,46,50,"Knight of Devotion",20825,1, instance_npcname("ig_trial_ctrl") + "::OnRound2Dead";
+	}
+	end;
+
+OnRound2Dead:
+	if ('step != 3 || mobcount('map_4igd$, instance_npcname("ig_trial_ctrl") + "::OnRound2Dead") != 0)
+		end;
+	'step = 4;
+	cloakoffnpc instance_npcname("King's Knight#4igd");
+	mapannounce 'map_4igd$, "King's Knight: Impressive! You have passed both trials. Come speak with me.", bc_map, 0x00FF00;
+	end;
+}

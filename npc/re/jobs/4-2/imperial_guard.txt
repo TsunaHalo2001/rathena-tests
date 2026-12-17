@@ -1,0 +1,265 @@
+//===== rAthena Script =======================================
+//= Job change : Imperial Guard
+//===== Description: =========================================
+//- [Walkthrough conversion]
+//- Imperial Guard 4th job advancement quest for Royal Guard.
+//- Takes place in Prontera Castle (prt_cas), Prontera, and
+//- the Tourney Hall of Justice instance (1@4igd).
+//===== Changelogs: ==========================================
+//= 1.0 First version.
+//============================================================
+
+prt_cas,181,10,5	script	King's Knight#ig	4JOB_KINGS_NIGHT,{
+	if (Class == JOB_IMPERIAL_GUARD || Class == JOB_IMPERIAL_GUARD2) {
+		mes "[King's Knight]";
+		mes "Stand tall, Imperial Guard.";
+		mes "May your shield and lance ever uphold the honor of the kingdom.";
+		close;
+	}
+	if (Class != JOB_ROYAL_GUARD_T && Class != JOB_ROYAL_GUARD_T2) {
+		mes "[King's Knight]";
+		mes "Only a seasoned Royal Guard who has walked the transcendent path may take the Imperial Guard trial.";
+		close;
+	}
+	if (BaseLevel < 200 || JobLevel < 70) {
+		mes "[King's Knight]";
+		mes "You have potential, Royal Guard, but the trial of the Imperial Guard demands greater mastery.";
+		next;
+		mes "[King's Knight]";
+		mes "Return to me once you have reached ^dd5555Base Level 200^000000 and ^dd5555Job Level 70^000000.";
+		close;
+	}
+
+	// State 5: Both trial rounds cleared -> Final job advancement
+	if (isbegin_quest(3440) == 1 && (isbegin_quest(3437) == 2 || isbegin_quest(3439) == 2)) {
+		mes "[King's Knight]";
+		mes "You have proven both your conviction and your strength in the Tourney Hall of Justice.";
+		mes "Are you ready to take the oath and ascend as an ^0000ffImperial Guard^000000?";
+		next;
+		if (select( "Accept the promotion.", "I need a moment." ) == 2) {
+			mes "[King's Knight]";
+			mes "Take your time to prepare, then speak with me again.";
+			close;
+		}
+		if (SkillPoint > 0) {
+			mes "[King's Knight]";
+			mes "Please allocate all of your remaining skill points before advancing.";
+			close;
+		}
+		if (checkriding() || hascashmount()) {
+			mes "[King's Knight]";
+			mes "Please dismount from your mount before taking the oath.";
+			close;
+		}
+		if (!checkweight(490087, 1)) {
+			mes "[King's Knight]";
+			mes "Your inventory is too heavy. Please make room for your advancement reward and speak with me again.";
+			close;
+		}
+		completequest 3440;
+		jobchange JOB_IMPERIAL_GUARD;
+		getitem 490087, 1;	// 4th_Q_Necklace
+		specialeffect2 EF_ANGEL2;
+		mes "[King's Knight]";
+		mes "Congratulations, ^0000ffImperial Guard^000000!";
+		mes "Carry this Hourglass Necklace as a symbol of your new rank, and let your light shield the realm.";
+		close;
+	}
+
+	// State 4: Trial active -> Create / Enter Tourney Hall of Justice
+	if (isbegin_quest(3440) == 1) {
+		.@party_id = getcharid(1);
+		if (.@party_id == 0) {
+			mes "[King's Knight]";
+			mes "The Tourney Hall of Justice is a solo trial.";
+			mes "Please form a ^dd55551-person party^000000 and speak with me again.";
+			close;
+		}
+		if (is_party_leader() == false) {
+			mes "[King's Knight]";
+			mes "Only the party leader may open the Tourney Hall of Justice.";
+			close;
+		}
+		getpartymember .@party_id, 0;
+		if ($@partymembercount != 1) {
+			mes "[King's Knight]";
+			mes "No allies may accompany you into the Tourney Hall of Justice.";
+			mes "Please ensure your party has ^dd5555only 1 member^000000.";
+			close;
+		}
+
+		.@md_name$ = "Tourney Hall of Justice";
+		mes "[King's Knight]";
+		mes "Are you prepared to face the trials inside the ^0000ff" + .@md_name$ + "^000000?";
+		next;
+		switch( select( "Prepare the Tourney Hall.", "Enter the Tourney Hall.", "Wait a moment." ) ) {
+		case 1:
+			if (instance_create(.@md_name$) < 0) {
+				mes "[King's Knight]";
+				mes "The Tourney Hall is already prepared or cannot be opened right now.";
+				close;
+			}
+			mes "[King's Knight]";
+			mes "The Tourney Hall of Justice is ready. Speak with me again to enter.";
+			close;
+		case 2:
+			switch( instance_enter(.@md_name$) ) {
+			case IE_OTHER:
+				mes "^ff0000An unknown error occurred while entering the instance.^000000";
+				close;
+			case IE_NOINSTANCE:
+				mes "[King's Knight]";
+				mes "The Tourney Hall has not been prepared yet. Please select 'Prepare the Tourney Hall' first.";
+				close;
+			case IE_NOMEMBER:
+				mes "[King's Knight]";
+				mes "You must be in a 1-person party to enter.";
+				close;
+			case IE_OK:
+				mapannounce "prt_cas", "" + strcharinfo(0) + " has entered the " + .@md_name$ + ".", bc_map, 0xFF9900;
+				end;
+			}
+			end;
+		case 3:
+			close;
+		}
+	}
+
+	// State 3: Both interviews completed -> Advance to Trial
+	if ((isbegin_quest(3432) == 1 || isbegin_quest(3433) == 1) && (isbegin_quest(3434) == 1 || isbegin_quest(3435) == 1)) {
+		mes "[King's Knight]";
+		mes "You have spoken with both the Knight of Devotion and the Knight of Armament.";
+		mes "Words alone do not forge an Imperial Guard—now you must prove your worth in combat.";
+		next;
+		if (isbegin_quest(3432) == 1)
+			completequest 3432;
+		else
+			completequest 3433;
+		if (isbegin_quest(3434) == 1)
+			completequest 3434;
+		else
+			completequest 3435;
+		setquest 3440;
+		if (isbegin_quest(3433) == 2 && isbegin_quest(3435) == 2)
+			setquest 3436;	// Round 1: Knight of Armament
+		else
+			setquest 3438;	// Round 1: Knight of Devotion
+		mes "[King's Knight]";
+		mes "You will face both knights in the ^0000ffTourney Hall of Justice^000000.";
+		mes "Form a ^dd55551-person party^000000 and speak with me when you are ready to begin.";
+		close;
+	}
+
+	// State 2: Interviews in progress
+	if (isbegin_quest(3430) > 0 || isbegin_quest(3431) > 0) {
+		mes "[King's Knight]";
+		mes "Please seek out both knights in Prontera and listen to their teachings:";
+		if (isbegin_quest(3430) == 1)
+			mes "- <NAVI>[Knight of Devotion]<INFO>prontera,58,364,0,101,0</INFO></NAVI> (Northwest Prontera)";
+		if (isbegin_quest(3431) == 1)
+			mes "- <NAVI>[Knight of Armament]<INFO>prontera,276,355,0,101,0</INFO></NAVI> (Northeast Prontera)";
+		close;
+	}
+
+	// State 1: Quest not started
+	mes "[King's Knight]";
+	mes "Welcome to Prontera Castle, Royal Guard.";
+	mes "You have honed your lance and shield to the pinnacle of your order.";
+	next;
+	mes "[King's Knight]";
+	mes "If you wish to step beyond and become an ^0000ffImperial Guard^000000, you must understand both pillars of our order and pass the Trial of Justice.";
+	next;
+	if (select( "I will take the trial.", "Perhaps later." ) == 2) {
+		mes "[King's Knight]";
+		mes "Return whenever you are ready.";
+		close;
+	}
+	setquest 3430;
+	setquest 3431;
+	mes "[King's Knight]";
+	mes "First, go to Prontera and speak with our two senior knights:";
+	mes "- <NAVI>[Knight of Devotion]<INFO>prontera,58,364,0,101,0</INFO></NAVI> in Northwest Prontera";
+	mes "- <NAVI>[Knight of Armament]<INFO>prontera,276,355,0,101,0</INFO></NAVI> in Northeast Prontera";
+	next;
+	mes "[King's Knight]";
+	mes "Once you have spoken with both of them, return to me.";
+	close;
+
+OnInit:
+	questinfo( QTYPE_JOBQUEST, QMARK_YELLOW, "(Class == JOB_ROYAL_GUARD_T || Class == JOB_ROYAL_GUARD_T2) && BaseLevel >= 200 && JobLevel >= 70 && isbegin_quest(3430) == 0 && isbegin_quest(3431) == 0 && isbegin_quest(3440) == 0" );
+	questinfo( QTYPE_JOBQUEST, QMARK_YELLOW, "(isbegin_quest(3432) == 1 || isbegin_quest(3433) == 1) && (isbegin_quest(3434) == 1 || isbegin_quest(3435) == 1) && isbegin_quest(3440) == 0" );
+	questinfo( QTYPE_JOBQUEST, QMARK_YELLOW, "isbegin_quest(3440) == 1 && (isbegin_quest(3437) == 2 || isbegin_quest(3439) == 2)" );
+	end;
+}
+
+prontera,58,364,5	script	Knight of Devotion#ig	4JOB_DEVOTION_NIGHT,{
+	if (isbegin_quest(3430) == 1) {
+		mes "[Knight of Devotion]";
+		mes "So the King's Knight sent you to me.";
+		mes "Tell me, Royal Guard—what do you believe is the true foundation of an Imperial Guard?";
+		next;
+		if (select( "Powerful equipment and superior swordsmanship.", "Unwavering faith and loyalty." ) == 1) {
+			changequest 3430, 3432;
+			mes "[Knight of Devotion]";
+			mes "Steel and skill are sharp tools indeed, though remember that a knight's heart must guide the blade.";
+		} else {
+			changequest 3430, 3433;
+			mes "[Knight of Devotion]";
+			mes "Well spoken. Devotion and loyalty are what keep a guardian standing when all else fails.";
+		}
+		next;
+		if (isbegin_quest(3431) == 1) {
+			mes "[Knight of Devotion]";
+			mes "Go speak with the <NAVI>[Knight of Armament]<INFO>prontera,276,355,0,101,0</INFO></NAVI> in Northeast Prontera next.";
+			navigateto("prontera",276,355);
+		} else {
+			mes "[Knight of Devotion]";
+			mes "You have heard from both of us. Return to the <NAVI>[King's Knight]<INFO>prt_cas,181,10,0,101,0</INFO></NAVI> inside Prontera Castle.";
+			navigateto("prt_cas",181,10);
+		}
+		close;
+	}
+	mes "[Knight of Devotion]";
+	mes "May devotion guide your shield, adventurer.";
+	close;
+
+OnInit:
+	questinfo( QTYPE_JOBQUEST, QMARK_YELLOW, "isbegin_quest(3430) == 1" );
+	end;
+}
+
+prontera,276,355,3	script	Knight of Armament#ig	4JOB_ARMED_NIGHT,{
+	if (isbegin_quest(3431) == 1) {
+		mes "[Knight of Armament]";
+		mes "Ah, a Royal Guard seeking the fourth rank.";
+		mes "Answer me honestly: what matters most when standing at the vanguard?";
+		next;
+		if (select( "Powerful equipment and superior swordsmanship.", "Unwavering faith and loyalty." ) == 1) {
+			changequest 3431, 3434;
+			mes "[Knight of Armament]";
+			mes "A practical answer. Without mastery of arms and armor, conviction alone cannot turn a blade.";
+		} else {
+			changequest 3431, 3435;
+			mes "[Knight of Armament]";
+			mes "Spirit is admirable, though never neglect the discipline of your weapons and armor.";
+		}
+		next;
+		if (isbegin_quest(3430) == 1) {
+			mes "[Knight of Armament]";
+			mes "Seek out the <NAVI>[Knight of Devotion]<INFO>prontera,58,364,0,101,0</INFO></NAVI> in Northwest Prontera next.";
+			navigateto("prontera",58,364);
+		} else {
+			mes "[Knight of Armament]";
+			mes "Now return to the <NAVI>[King's Knight]<INFO>prt_cas,181,10,0,101,0</INFO></NAVI> inside Prontera Castle.";
+			navigateto("prt_cas",181,10);
+		}
+		close;
+	}
+	mes "[Knight of Armament]";
+	mes "Keep your lance sharp and your armor ready.";
+	close;
+
+OnInit:
+	questinfo( QTYPE_JOBQUEST, QMARK_YELLOW, "isbegin_quest(3431) == 1" );
+	end;
+}

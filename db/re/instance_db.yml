@@ -583,3 +583,10 @@ Body:
       Map: 1@exsh
       X: 90
       Y: 35
+  - Id: 80
+    Name: Tourney Hall of Justice
+    TimeLimit: 1200
+    Enter:
+      Map: 1@4igd
+      X: 50
+      Y: 46
