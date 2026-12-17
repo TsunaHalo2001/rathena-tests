@@ -40,3 +40,12 @@
 Header:
   Type: INSTANCE_DB
   Version: 2
+
+Body:
+  - Id: 1000
+    Name: Tourney Hall of Justice
+    TimeLimit: 1200
+    Enter:
+      Map: 1@4igd
+      X: 50
+      Y: 46

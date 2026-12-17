@@ -1144,3 +1144,129 @@ Header:
 #      - Item: Zombie_Master_Card
 #        Rate: 1
 #        StealProtected: true
+
+Body:
+  - Id: 20823
+    AegisName: 4JOB_KINGS_NIGHT
+    Name: King's Knight
+    Level: 200
+    Hp: 5000000
+    Attack: 3000
+    Attack2: 4000
+    Defense: 300
+    MagicDefense: 150
+    Str: 130
+    Agi: 100
+    Vit: 140
+    Int: 140
+    Dex: 130
+    Luk: 120
+    AttackRange: 2
+    SkillRange: 10
+    ChaseRange: 12
+    Size: Medium
+    Race: Human
+    Element: Neutral
+    ElementLevel: 2
+    WalkSpeed: 150
+    AttackDelay: 1000
+    AttackMotion: 500
+    DamageMotion: 400
+    Ai: 21
+    Class: Boss
+    Modes:
+      Detector: true
+      TeleportBlock: true
+  - Id: 20824
+    AegisName: 4JOB_AGONY_NIGHT
+    Name: Knight of Agony
+    Level: 200
+    Hp: 4800000
+    Attack: 3000
+    Attack2: 4000
+    Defense: 300
+    MagicDefense: 150
+    Str: 130
+    Agi: 100
+    Vit: 140
+    Int: 140
+    Dex: 130
+    Luk: 120
+    AttackRange: 2
+    SkillRange: 10
+    ChaseRange: 12
+    Size: Medium
+    Race: Human
+    Element: Neutral
+    ElementLevel: 2
+    WalkSpeed: 150
+    AttackDelay: 1000
+    AttackMotion: 500
+    DamageMotion: 400
+    Ai: 21
+    Class: Boss
+    Modes:
+      Detector: true
+      TeleportBlock: true
+  - Id: 20825
+    AegisName: 4JOB_DEVOTION_NIGHT
+    Name: Knight of Devotion
+    Level: 200
+    Hp: 4800000
+    Attack: 2858
+    Attack2: 4128
+    Defense: 299
+    MagicDefense: 163
+    Str: 118
+    Agi: 99
+    Vit: 147
+    Int: 162
+    Dex: 130
+    Luk: 134
+    AttackRange: 2
+    SkillRange: 10
+    ChaseRange: 12
+    Size: Medium
+    Race: Human
+    Element: Neutral
+    ElementLevel: 2
+    WalkSpeed: 150
+    AttackDelay: 1000
+    AttackMotion: 500
+    DamageMotion: 400
+    Ai: 21
+    Class: Boss
+    Modes:
+      Detector: true
+      TeleportBlock: true
+  - Id: 20826
+    AegisName: 4JOB_ARMED_NIGHT
+    Name: Knight of Armament
+    Level: 200
+    Hp: 5000000
+    Attack: 4548
+    Attack2: 6628
+    Defense: 320
+    MagicDefense: 150
+    Str: 160
+    Agi: 110
+    Vit: 145
+    Int: 115
+    Dex: 135
+    Luk: 120
+    AttackRange: 2
+    SkillRange: 10
+    ChaseRange: 12
+    Size: Medium
+    Race: Human
+    Element: Neutral
+    ElementLevel: 2
+    WalkSpeed: 150
+    AttackDelay: 1000
+    AttackMotion: 500
+    DamageMotion: 400
+    Ai: 21
+    Class: Boss
+    Modes:
+      Detector: true
+      TeleportBlock: true
