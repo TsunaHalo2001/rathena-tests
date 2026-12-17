@@ -46,7 +46,7 @@ prt_cas,181,10,5	script	King's Knight#ig	4JOB_KINGS_NIGHT,{
 			mes "Please allocate all of your remaining skill points before advancing.";
 			close;
 		}
-		if (checkriding() || hascashmount()) {
+		if (checkriding() || ismounting()) {
 			mes "[King's Knight]";
 			mes "Please dismount from your mount before taking the oath.";
 			close;
