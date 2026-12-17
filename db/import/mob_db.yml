@@ -1165,7 +1165,7 @@ Body:
     SkillRange: 10
     ChaseRange: 12
     Size: Medium
-    Race: Human
+    Race: Demihuman
     Element: Neutral
     ElementLevel: 2
     WalkSpeed: 150
@@ -1196,7 +1196,7 @@ Body:
     SkillRange: 10
     ChaseRange: 12
     Size: Medium
-    Race: Human
+    Race: Demihuman
     Element: Neutral
     ElementLevel: 2
     WalkSpeed: 150
@@ -1227,7 +1227,7 @@ Body:
     SkillRange: 10
     ChaseRange: 12
     Size: Medium
-    Race: Human
+    Race: Demihuman
     Element: Neutral
     ElementLevel: 2
     WalkSpeed: 150
@@ -1258,7 +1258,7 @@ Body:
     SkillRange: 10
     ChaseRange: 12
     Size: Medium
-    Race: Human
+    Race: Demihuman
     Element: Neutral
     ElementLevel: 2
     WalkSpeed: 150
