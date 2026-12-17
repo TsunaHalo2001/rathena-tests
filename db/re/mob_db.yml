@@ -15668,7 +15668,7 @@ Body:
       - Item: Old_Card_Album
         Rate: 500
       - Item: Espantaviejas_ticket
-        Rate: 100000
+        Rate: 10000
         StealProtected: true
   - Id: 1325
     AegisName: TREASURE_BOX2
@@ -15709,7 +15709,7 @@ Body:
       - Item: Sg_Weapon_Supply_Box
         Rate: 5
       - Item: Espantaviejas_ticket
-        Rate: 100000
+        Rate: 10000
         StealProtected: true
   - Id: 1326
     AegisName: TREASURE_BOX3
@@ -15750,7 +15750,7 @@ Body:
       - Item: Old_Card_Album
         Rate: 500
       - Item: Espantaviejas_ticket
-        Rate: 100000
+        Rate: 10000
         StealProtected: true
   - Id: 1327
     AegisName: TREASURE_BOX4
@@ -15791,7 +15791,7 @@ Body:
       - Item: Sg_Weapon_Supply_Box
         Rate: 5
       - Item: Espantaviejas_ticket
-        Rate: 100000
+        Rate: 10000
         StealProtected: true
   - Id: 1328
     AegisName: TREASURE_BOX5
@@ -15832,7 +15832,7 @@ Body:
       - Item: Old_Card_Album
         Rate: 500
       - Item: Espantaviejas_ticket
-        Rate: 100000
+        Rate: 10000
         StealProtected: true
   - Id: 1329
     AegisName: TREASURE_BOX6
@@ -15873,7 +15873,7 @@ Body:
       - Item: Sg_Weapon_Supply_Box
         Rate: 5
       - Item: Espantaviejas_ticket
-        Rate: 100000
+        Rate: 10000
         StealProtected: true
   - Id: 1330
     AegisName: TREASURE_BOX7
@@ -15914,7 +15914,7 @@ Body:
       - Item: Old_Card_Album
         Rate: 500
       - Item: Espantaviejas_ticket
-        Rate: 100000
+        Rate: 10000
         StealProtected: true
   - Id: 1331
     AegisName: TREASURE_BOX8
@@ -15955,7 +15955,7 @@ Body:
       - Item: Sg_Weapon_Supply_Box
         Rate: 5
       - Item: Espantaviejas_ticket
-        Rate: 100000
+        Rate: 10000
         StealProtected: true
   - Id: 1332
     AegisName: TREASURE_BOX9
@@ -15996,7 +15996,7 @@ Body:
       - Item: Old_Card_Album
         Rate: 500
       - Item: Espantaviejas_ticket
-        Rate: 100000
+        Rate: 10000
         StealProtected: true
   - Id: 1333
     AegisName: TREASURE_BOX10
@@ -16037,7 +16037,7 @@ Body:
       - Item: Sg_Weapon_Supply_Box
         Rate: 5
       - Item: Espantaviejas_ticket
-        Rate: 100000
+        Rate: 10000
         StealProtected: true
   - Id: 1334
     AegisName: TREASURE_BOX11
@@ -16078,7 +16078,7 @@ Body:
       - Item: Old_Card_Album
         Rate: 500
       - Item: Espantaviejas_ticket
-        Rate: 100000
+        Rate: 10000
         StealProtected: true
   - Id: 1335
     AegisName: TREASURE_BOX12
@@ -16119,7 +16119,7 @@ Body:
       - Item: Sg_Weapon_Supply_Box
         Rate: 5
       - Item: Espantaviejas_ticket
-        Rate: 100000
+        Rate: 10000
         StealProtected: true
   - Id: 1336
     AegisName: TREASURE_BOX13
@@ -16160,7 +16160,7 @@ Body:
       - Item: Old_Card_Album
         Rate: 500
       - Item: Espantaviejas_ticket
-        Rate: 100000
+        Rate: 10000
         StealProtected: true
   - Id: 1337
     AegisName: TREASURE_BOX14
@@ -16201,7 +16201,7 @@ Body:
       - Item: Sg_Weapon_Supply_Box
         Rate: 5
       - Item: Espantaviejas_ticket
-        Rate: 100000
+        Rate: 10000
         StealProtected: true
   - Id: 1338
     AegisName: TREASURE_BOX15
@@ -16242,7 +16242,7 @@ Body:
       - Item: Old_Card_Album
         Rate: 500
       - Item: Espantaviejas_ticket
-        Rate: 100000
+        Rate: 10000
         StealProtected: true
   - Id: 1339
     AegisName: TREASURE_BOX16
