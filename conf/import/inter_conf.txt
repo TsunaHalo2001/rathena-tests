@@ -1,0 +1,8 @@
+// Environment-specific Inter Server (SQL) overrides
+login_server_pw: mariobros
+ipban_db_pw: mariobros
+char_server_pw: mariobros
+map_server_pw: mariobros
+web_server_pw: mariobros
+log_db_pw: mariobros
+log_db_db: log

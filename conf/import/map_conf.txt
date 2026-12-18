@@ -1,0 +1,4 @@
+// Environment-specific Map Server overrides
+passwd: mariobros
+char_ip: 127.0.0.1
+map_ip: 34.68.146.243

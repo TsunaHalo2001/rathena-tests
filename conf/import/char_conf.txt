@@ -1,0 +1,6 @@
+// Environment-specific Char Server overrides
+passwd: mariobros
+server_name: EspantaviejasRO
+wisp_server_name: EspantaviejasRO
+login_ip: 127.0.0.1
+char_ip: 34.68.146.243

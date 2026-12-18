@@ -1,0 +1,5 @@
+// Official rAthena QoL settings
+feature.atcommand_suggestions: on
+feature.warp_suggestions: on
+feature.instance_allow_reconnect: yes
+homunculus_autoloot: yes
