@@ -6,25 +6,25 @@ Body:
   - Name: cash_shop_mineral
     Items:
       - Index: 0
-        Item: Elunium_Box
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 1
-        Item: Oridecon_Box
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 2
         Item: Elunium_Box_
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 3
+      - Index: 1
         Item: Oridecon_Box_
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 2
+        Item: Elunium_Box
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 3
+        Item: Oridecon_Box
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
@@ -92,242 +92,242 @@ Body:
   - Name: cash_shop_pack
     Items:
       - Index: 0
-        Item: Max_Weight_Up_Box
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
+        Item: Shadow_Random_Mix
+        Zeny: 100000
       - Index: 1
-        Item: Inventory_Ex
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 2
-        Item: Metal_7_Ticket
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 3
-        Item: Booster_W_Up_3
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 4
-        Item: Boost_Up_1
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 5
-        Item: Booster_RandomOpt_P
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 6
-        Item: Booster_RandomOpt_M
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 7
-        Item: True_Hunting_9Refine
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 8
-        Item: True_Hunting_Opt_A
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 9
-        Item: True_Hunting_Opt_B
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 10
         Item: EXP_Overclocker
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 1
-      - Index: 11
+      - Index: 2
         Item: Food_Box_Lv1
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 1
-      - Index: 12
-        Item: Shadow_Random_Mix
-        Zeny: 100000
-      - Index: 13
+      - Index: 3
         Item: Kr_B_Special01
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 1
-  - Name: cash_shop_equipment
-    Items:
-      - Index: 0
-        Item: Boost_Atk_Box
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 40
-      - Index: 1
-        Item: Boost_Ran_Box
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 40
-      - Index: 2
-        Item: Boost_Ele_Box
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 40
-      - Index: 3
-        Item: Boost_Defn_Box
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 40
       - Index: 4
-        Item: Black_Shiba_Bundle_A
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 20
-      - Index: 5
-        Item: BRO_SM_Package
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 20
-      - Index: 6
-        Item: Kardui_Bundle_A
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 20
-  - Name: cash_shop_headgear
-    Items:
-      - Index: 0
-        Item: Booster_Mask_A
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 1
-        Item: Booster_Mask_B
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 2
-        Item: Booster_Mask_C
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 3
-        Item: Vanargand_Helm
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 4
-        Item: Evil_Marcher_Hat
+        Item: Inventory_Ex
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 5
-        Item: Republic_Hat
+        Item: Max_Weight_Up_Box
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 6
-        Item: Crow_Tengu_Mask
+        Item: Metal_7_Ticket
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 7
-        Item: Tengu_Scroll
+        Item: Boost_Up_1
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 8
-        Item: Crown_Of_Deceit_Box
+        Item: Booster_RandomOpt_M
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 9
-        Item: Tare_Pope_
+        Item: Booster_RandomOpt_P
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 10
-        Item: Black_Devil_Mask_Box
+        Item: Booster_W_Up_3
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 11
-        Item: Chatty_Parrot
+        Item: True_Hunting_9Refine
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 12
-        Item: Blue_Poring_Bubble
+        Item: True_Hunting_Opt_A
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 13
-        Item: Scuba_Mask_K
+        Item: True_Hunting_Opt_B
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+  - Name: cash_shop_equipment
+    Items:
+      - Index: 0
+        Item: BRO_SM_Package
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 20
+      - Index: 1
+        Item: Black_Shiba_Bundle_A
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 20
+      - Index: 2
+        Item: Kardui_Bundle_A
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 20
+      - Index: 3
+        Item: Boost_Atk_Box
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 40
+      - Index: 4
+        Item: Boost_Defn_Box
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 40
+      - Index: 5
+        Item: Boost_Ele_Box
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 40
+      - Index: 6
+        Item: Boost_Ran_Box
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 40
+  - Name: cash_shop_headgear
+    Items:
+      - Index: 0
+        Item: Black_Devil_Mask_Box
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 1
+        Item: Crown_Of_Deceit_Box
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 2
+        Item: Memories_Of_Lovers
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 3
+        Item: GodOfWinds_Fan
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 4
+        Item: Falconer_Flute_C
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 5
+        Item: Mask_Of_Orochimaru_C
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 6
+        Item: Blue_Poring_Bubble
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 7
+        Item: Fish_Head_Hat
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 8
+        Item: Fillet_Green
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 9
+        Item: Fillet_White
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 10
+        Item: EXP_Processor_
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 11
+        Item: Victory_Wing_Ear
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 12
+        Item: Victory_Wing_Ear_
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 13
+        Item: Black_Musang_Hat
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 14
-        Item: FortunetellinSealed
+        Item: Hat_Of_Girl
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 15
-        Item: Freyja_Crown_J
+        Item: Jasper_Crest
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 16
-        Item: Egir_Helm_K
+        Item: Boitata_Hat
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 17
-        Item: Egirnion_Helm
+        Item: Evil_Marcher_Hat
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 18
-        Item: New_Wave_Sunglasses
+        Item: Jinn_Marin_Balloon
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
@@ -339,307 +339,313 @@ Body:
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 20
-        Item: Yummy_Lollipop
+        Item: Ear_OF_Abyss
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 21
-        Item: Fancy_Phantom_Mask
+        Item: Ear_OF_Spirit
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 22
-        Item: Flaward_Hat_EXE
+        Item: White_Boys_Hat
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 23
-        Item: Shaokahn_Helmet_EXE
+        Item: Arbitrator_Shawl_US
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 24
-        Item: Niflheim_Bunny_Hat
+        Item: CatharinaPawnBrad60
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 25
-        Item: Jasper_Crest
+        Item: Orcsuccessionhelm_TW
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 26
-        Item: Black_Musang_Hat
+        Item: Tare_Pope_
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 27
-        Item: CitrusRibbon
+        Item: Yummy_Lollipop
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 28
-        Item: Wonder_Egg_Basket
+        Item: MVP_Basketball
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 29
-        Item: Royalguard_Necklace
+        Item: Wing_Headphone
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 30
-        Item: Jejecap_JP
+        Item: Baby_Dragon_Hat
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 31
-        Item: RuneHelm
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 32
-        Item: Rainbow_Star
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 33
-        Item: FlyingGalapago
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 34
-        Item: Boitata_Hat_J
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 35
-        Item: Boitata_Hat
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 37
-        Item: Maneater_Flower_Hairpin
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 38
-        Item: Gravekeeper_Blinker
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 39
-        Item: Toy_Syringe
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 40
-        Item: Witchs_Hat
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 41
-        Item: Love_Piece
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 42
-        Item: Hankie_In_Mouth
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 43
         Item: Chilly_Breath
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 44
-        Item: Baron_Evil_Eye
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 45
-        Item: Mask_of_Hero
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 46
-        Item: Long_Tongue
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 47
+      - Index: 32
         Item: Nero_Mask
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 48
-        Item: Pale_Moon_Hat
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 49
-        Item: Sting_Silk_Ribbon
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 50
-        Item: GatesofNetherworld
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 51
-        Item: Victory_Ear_JP
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 52
-        Item: Victory_Wing_Ear_
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 53
-        Item: Victory_Wing_Ear
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 54
-        Item: PoPe_Osuwari_Head
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 55
-        Item: Heaven_Cage
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 56
-        Item: OpenAir_Headset
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 57
-        Item: Wild_Poring_Rider
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 58
+      - Index: 33
         Item: 10_Type_Glasses
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 59
-        Item: Wolf_Officer_Hat
+      - Index: 34
+        Item: Exosrcist_Glass
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 60
-        Item: Vassalage_Necklace
+      - Index: 35
+        Item: Gravekeeper_Blinker
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 61
-        Item: Mechanical_Plant_Hat
+      - Index: 36
+        Item: Monster_Fish_Gill
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 62
+      - Index: 37
+        Item: Hexagon_Spectacles
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 38
+        Item: There_Is_Something
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 39
+        Item: Thornbush_Hairband
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 40
+        Item: Hankie_In_Mouth
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 41
+        Item: Leek_In_Mouth
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 42
+        Item: Long_Tongue
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 43
+        Item: Witchs_Hat
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 44
+        Item: Angeling_KnitCap
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 45
+        Item: Boitata_Hat_J
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 46
+        Item: CelestialWoman_Flower
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 47
+        Item: Maneater_Flower_Hairpin
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 48
+        Item: Drama_Clockwork
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 49
+        Item: Fancy_Phantom_Mask
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 50
+        Item: CD_In_Mouth
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 51
+        Item: Icecream_Hat
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 52
+        Item: Red_Cherry_Blossom
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 53
+        Item: Frozen_Land_Rose
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 54
+        Item: Baron_Evil_Eye
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 55
+        Item: Vacation_Hat
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 56
+        Item: New_Wave_Sunglasses
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 57
+        Item: Pale_Moon_Hat
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 58
         Item: Faceworm_Egg_Shell
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
+      - Index: 59
+        Item: Niflheim_Bunny_Hat
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 60
+        Item: Wild_Poring_Rider
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 61
+        Item: Tengu_Scroll
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 62
+        Item: Scuba_Mask_K
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
       - Index: 63
-        Item: Phantom_Ear_
+        Item: Egir_Helm_K
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 64
-        Item: Royal_Mantle
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 65
-        Item: Luwmin_Ice
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 66
         Item: Exa_Goat_Cap
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
+      - Index: 65
+        Item: Heaven_Cage
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 66
+        Item: Mechanical_Plant_Hat
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
       - Index: 67
-        Item: PureWhite_Marching_Hat
+        Item: Love_Piece
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 68
-        Item: Phantom_Cap
+        Item: SurviveOrb
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 69
-        Item: Themis_Helm
+        Item: Goal_Tender_Mask
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 70
-        Item: Mountain_Helmet
+        Item: Survive_Circlet
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 71
-        Item: Frozen_Land_Rose
+        Item: YDragon_SkyWing
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
@@ -651,547 +657,535 @@ Body:
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 73
-        Item: GodOfWinds_Fan
+        Item: Shaokahn_Helmet_EXE
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 74
-        Item: Striking_hat
+        Item: Flaward_Hat_EXE
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 75
-        Item: Imperial_Glory
+        Item: RuneHelm
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 76
-        Item: Guardian_Claus
+        Item: PureWhite_Marching_Hat
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 77
-        Item: QueenAnzRevenge
+        Item: Rainbow_Star
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 78
-        Item: CatharinaPawnBrad60
+        Item: Toy_Syringe
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 79
-        Item: Red_Baby_Dragon
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 80
-        Item: White_Boys_Hat
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 81
-        Item: Tha_Maero_Mask_J
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 82
-        Item: Northern_Cross
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 83
-        Item: Falconer_Flute_C
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 84
-        Item: Mask_Of_Orochimaru_C
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 85
-        Item: EXP_Processor_
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 86
-        Item: Ribbon_Of_Life_J
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 87
-        Item: GorgonCoronet
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 88
-        Item: Runaway_Accelerator
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 89
-        Item: Fafnir_Helm
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 90
-        Item: LittleGarden
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 91
-        Item: Astro_Circle
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 92
-        Item: Thornbush_Hairband
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 93
-        Item: There_Is_Something
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 94
-        Item: Red_Cherry_Blossom
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 95
-        Item: NostalgiaCherryBlossom
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 96
-        Item: YDragon_SkyWing
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 97
-        Item: Mob_Scarf
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 98
-        Item: Yellow_Scarf
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 99
-        Item: Pope_Ribbon_R_
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 100
-        Item: Purple_Cat_Ears_Beret
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 101
-        Item: Hairband_Of_Asmodeus_
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 102
-        Item: Phantom_Of_Masquerade
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 103
-        Item: Lord_of_Royals
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 104
-        Item: Diving_Goggles
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 105
-        Item: Cons_Of_Earth_J
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 106
-        Item: Heavenly_Order
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 107
-        Item: Angeling_KnitCap
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 108
-        Item: Drama_Clockwork
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 109
-        Item: Sleep_RedSheep
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 110
-        Item: Rebel_Pocket_Watch
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 111
-        Item: Ally_of_the_Demons
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 112
-        Item: Curse_Eats_the_World
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 113
-        Item: ScarfOfHero_J
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 114
-        Item: Fluffy_Lovely_Fox
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 115
-        Item: Sacred_Lapel
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 116
-        Item: YinYang_Earring_Y
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 117
-        Item: Arbitrator_Shawl_US
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 121
-        Item: Demons_Familiar_
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 122
-        Item: Ghost_Fire
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 124
-        Item: Squirrel_Ear_Hat
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 129
-        Item: Faith_Of_Yggdrasil
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 136
-        Item: Guardian_Helm_
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 137
-        Item: Legacy_of_Wise_One_J
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 138
-        Item: Garden_Of_Eden
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 139
-        Item: Ear_OF_Spirit
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 140
-        Item: Einherial_Mantle
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 142
-        Item: Moroc_Slave_TW
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 144
-        Item: Ear_OF_Abyss
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 145
-        Item: Crown_Of_Saint_Jp
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 146
-        Item: Old_Moroc_Acc
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 147
-        Item: CharmOfAnywhere
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 148
-        Item: Wild_Beast
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 149
-        Item: Imperial_Feather
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 150
-        Item: Orcsuccessionhelm_TW
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 151
-        Item: Goal_Tender_Mask
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 152
-        Item: Icecream_Hat
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 153
-        Item: Baby_Dragon_Hat
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 154
-        Item: Exosrcist_Glass
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 155
-        Item: Memories_Of_Lovers
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 156
-        Item: CelestialWoman_Flower
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 157
-        Item: Cylinder_Hairband
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 158
-        Item: Monster_Fish_Gill
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 159
         Item: Ancient_Elven_Ear_J
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 160
+      - Index: 80
+        Item: Mask_of_Hero
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 81
+        Item: Vassalage_Necklace
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 82
+        Item: Astro_Circle
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 83
+        Item: Imperial_Feather
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 84
+        Item: Imperial_Glory
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 85
+        Item: FortunetellinSealed
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 86
+        Item: Sting_Silk_Ribbon
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 87
+        Item: Royalguard_Necklace
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 88
+        Item: Chatty_Parrot
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 89
+        Item: Crow_Tengu_Mask
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 90
         Item: Lunar_Rainbow
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 161
-        Item: CD_In_Mouth
+      - Index: 91
+        Item: Vanargand_Helm
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 162
-        Item: Hexagon_Spectacles
+      - Index: 92
+        Item: Luwmin_Ice
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 163
-        Item: Survive_Circlet
+      - Index: 93
+        Item: Yellow_Scarf
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 164
-        Item: SurviveOrb
+      - Index: 94
+        Item: Royal_Mantle
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 165
-        Item: Wing_Headphone
+      - Index: 95
+        Item: Ghost_Fire
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 166
-        Item: Jinn_Marin_Balloon
+      - Index: 96
+        Item: Einherial_Mantle
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 167
-        Item: Leek_In_Mouth
+      - Index: 97
+        Item: OpenAir_Headset
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 168
-        Item: MVP_Basketball
+      - Index: 98
+        Item: CitrusRibbon
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 169
-        Item: Hat_Of_Girl
+      - Index: 99
+        Item: Red_Baby_Dragon
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 170
-        Item: Fish_Head_Hat
+      - Index: 100
+        Item: Cylinder_Hairband
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 171
-        Item: Vacation_Hat
+      - Index: 101
+        Item: Mob_Scarf
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 172
-        Item: Fillet_Green
+      - Index: 102
+        Item: Guardian_Claus
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 173
-        Item: Fillet_White
+      - Index: 103
+        Item: GorgonCoronet
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 174
-        Item: Purified_Pigeon_US
+      - Index: 104
+        Item: Lord_of_Royals
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 175
+      - Index: 105
+        Item: Old_Moroc_Acc
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 106
+        Item: Tha_Maero_Mask_J
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 107
+        Item: Guardian_Helm_
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 108
+        Item: QueenAnzRevenge
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 109
+        Item: Cons_Of_Earth_J
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 110
+        Item: ScarfOfHero_J
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 111
+        Item: Republic_Hat
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 112
         Item: Twinhead_DragonScale_US
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 176
+      - Index: 113
+        Item: Ribbon_Of_Life_J
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 114
+        Item: Victory_Ear_JP
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 115
+        Item: CharmOfAnywhere
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 116
         Item: Divine_Guard_Hat_
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 177
-        Item: GoodnEvil_Circlet_SH
+      - Index: 117
+        Item: Sacred_Lapel
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 178
+      - Index: 118
         Item: Moroc_Slave_TW
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 179
+      - Index: 119
+        Item: Demons_Familiar_
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 120
+        Item: Heavenly_Order
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 121
+        Item: LittleGarden
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 122
+        Item: PoPe_Osuwari_Head
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 123
+        Item: Purified_Pigeon_US
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 124
+        Item: Phantom_Of_Masquerade
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 125
+        Item: Rebel_Pocket_Watch
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 126
+        Item: Diving_Goggles
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 127
+        Item: Curse_Eats_the_World
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 128
+        Item: YinYang_Earring_Y
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 129
+        Item: Striking_hat
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 130
+        Item: Faith_Of_Yggdrasil
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 131
+        Item: Garden_Of_Eden
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 132
+        Item: NostalgiaCherryBlossom
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 133
+        Item: Runaway_Accelerator
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 134
+        Item: Crown_Of_Saint_Jp
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 135
+        Item: Legacy_of_Wise_One_J
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 136
+        Item: Hairband_Of_Asmodeus_
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 137
+        Item: Fluffy_Lovely_Fox
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 138
+        Item: GatesofNetherworld
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 139
+        Item: Themis_Helm
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 140
+        Item: Squirrel_Ear_Hat
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 141
+        Item: Mountain_Helmet
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 142
+        Item: Wonder_Egg_Basket
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 143
+        Item: Northern_Cross
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 144
+        Item: Pope_Ribbon_R_
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 145
+        Item: Purple_Cat_Ears_Beret
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 146
+        Item: Ally_of_the_Demons
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 147
+        Item: Jejecap_JP
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 148
+        Item: Freyja_Crown_J
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 149
         Item: Cat_Shampoo_Hat
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 150
+        Item: Sleep_RedSheep
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 151
+        Item: Phantom_Ear_
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 152
+        Item: Fafnir_Helm
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 153
+        Item: Wolf_Officer_Hat
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 154
+        Item: FlyingGalapago
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 155
+        Item: Booster_Mask_B
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 156
+        Item: Booster_Mask_C
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 157
+        Item: Booster_Mask_A
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 158
+        Item: Phantom_Cap
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 159
+        Item: Egirnion_Helm
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 160
+        Item: Wild_Beast
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 161
+        Item: GoodnEvil_Circlet_SH
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
@@ -1199,295 +1193,295 @@ Body:
   - Name: cash_shop_garment
     Items:
       - Index: 0
-        Item: Oxygen_Bomb_K
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 1
-        Item: Regia_Hunting_Manteau
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 2
-        Item: True_Hunting_Manteau
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 3
-        Item: Egir_Manteau_K
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 4
-        Item: Egirnion_Manteau
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 5
-        Item: Peuz_Manteau
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 6
-        Item: Fallen_Angel_Wing
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 7
-        Item: Spiritual_Cloth
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 8
-        Item: Baby_Boar_Bib
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 9
-        Item: Fafnir_Manteau
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 10
-        Item: Behemoth_Muffler
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 11
-        Item: Yoichi_Muffler
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 12
-        Item: Arabian_Manteau
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 13
-        Item: Owl_Baron_Mantle
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 14
-        Item: Glotoneria
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 15
-        Item: Elemental_Towel
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 16
-        Item: Devil_Manteau_JP
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 17
-        Item: Medical_Cape
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 18
-        Item: Scientist_Mantle
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 19
-        Item: Skin_Of_Marraco
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 20
-        Item: ErymanthianSkin
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 21
-        Item: Wind_Dragon_Coat
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 22
-        Item: Striking_Mikoshi
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 23
-        Item: Supplement_Part_Wing
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 24
-        Item: Fairy_Of_Eden
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 25
-        Item: Rainbow_Muffler_Jp
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 26
-        Item: Avareco
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 27
-        Item: Aegis_System
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 28
-        Item: Avoidance_Cape
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 29
-        Item: Cutoff_Manteau
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 30
-        Item: Day_of_the_Dead
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 31
-        Item: Mystical_Wing
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 32
-        Item: Divine_Phoenix
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 33
-        Item: MD_Geffen_Cloth_JP
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 34
-        Item: Hero_Favor
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 35
-        Item: Valkyrie_Cape
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 36
-        Item: Water_Dragon_Coat
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 37
-        Item: RedLotus_Stole
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 38
-        Item: Hero_Cape
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 39
-        Item: Loyalists_Hood
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 40
-        Item: Temporal_Manteau
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 41
-        Item: Bravery_Bag
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 42
-        Item: Enforcer_cape
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 43
-        Item: Clack_Of_Servival_
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 44
-        Item: Wakwak_Manteau
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 45
-        Item: Assassin_Muffler
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 46
         Item: Beach_Towel
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 47
+      - Index: 1
+        Item: Fallen_Angel_Wing
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 2
+        Item: Bravery_Bag
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 3
+        Item: Valkyrie_Cape
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 4
+        Item: RedLotus_Stole
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 5
+        Item: Hero_Cape
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 6
+        Item: Medical_Cape
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 7
+        Item: Water_Dragon_Coat
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 8
+        Item: Wind_Dragon_Coat
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 9
+        Item: Egir_Manteau_K
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 10
+        Item: Oxygen_Bomb_K
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 11
+        Item: Assassin_Muffler
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 12
+        Item: Regia_Hunting_Manteau
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 13
+        Item: Cutoff_Manteau
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 14
+        Item: Clack_Of_Servival_
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 15
+        Item: Loyalists_Hood
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 16
+        Item: Peuz_Manteau
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 17
+        Item: Temporal_Manteau
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 18
+        Item: Wakwak_Manteau
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 19
+        Item: Elemental_Towel
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 20
+        Item: Arabian_Manteau
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 21
+        Item: Rainbow_Muffler_Jp
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 22
+        Item: True_Hunting_Manteau
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 23
+        Item: Skin_Of_Marraco
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 24
+        Item: Spiritual_Cloth
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 25
+        Item: Aegis_System
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 26
+        Item: Devil_Manteau_JP
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 27
+        Item: Hero_Favor
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 28
+        Item: Striking_Mikoshi
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 29
+        Item: Yoichi_Muffler
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 30
+        Item: Fairy_Of_Eden
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 31
+        Item: Behemoth_Muffler
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 32
+        Item: Supplement_Part_Wing
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 33
+        Item: Owl_Baron_Mantle
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 34
+        Item: Day_of_the_Dead
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 35
+        Item: Mystical_Wing
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 36
+        Item: ErymanthianSkin
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 37
+        Item: Fallen_Protect_Manteau
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 38
+        Item: Enforcer_cape
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 39
+        Item: Divine_Phoenix
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 40
+        Item: Baby_Boar_Bib
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 41
+        Item: Fafnir_Manteau
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 42
+        Item: Glotoneria
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 43
+        Item: Scientist_Mantle
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 44
+        Item: Avoidance_Cape
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 45
+        Item: Avareco
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 46
         Item: Royal_Payon_US
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
+      - Index: 47
+        Item: Egirnion_Manteau
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
       - Index: 48
-        Item: Fallen_Protect_Manteau
+        Item: MD_Geffen_Cloth_JP
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
@@ -1495,283 +1489,277 @@ Body:
   - Name: cash_shop_armor
     Items:
       - Index: 0
-        Item: Supper_Swimsuit_K
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 1
-        Item: Regia_Hunting_Mail
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 2
-        Item: True_Hunting_Mail
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 3
-        Item: Egir_Armor_K
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 4
-        Item: Egirnion_Armor
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 5
-        Item: Triad_God_Mail_J_
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 6
         Item: Nectar_Suit
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 7
-        Item: Cute_Frog_Raincoat
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 8
-        Item: Drake_Coat
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 9
-        Item: Oceanus_Blessing
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 10
-        Item: Imp_Powered_Suit
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 11
-        Item: Fluffy_Shark_Pajama
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 12
-        Item: Dark_Triad
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 13
-        Item: Entomologist_Mail
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 14
-        Item: Magical_Cloth
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 15
-        Item: Striking_Mail
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 16
-        Item: Paracelsus_Coat
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 17
-        Item: Armor_of_White_Thread
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 18
-        Item: Death_Bringer
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 19
-        Item: Assault_Suit
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 20
-        Item: White_Tiger_Armor
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 21
-        Item: Aramazd_revelation
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 22
-        Item: Platinum_Arbitrator
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 23
-        Item: lunar_eclipse_Armor_
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 24
-        Item: Fafnir_Scale_J
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 25
-        Item: Amazing_Grace
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 26
-        Item: EvilDragon_Armor
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 28
-        Item: Four_of_a_kind
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 29
-        Item: Loud_Park
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 30
-        Item: Elemental_Possession
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 31
-        Item: Orc_Load_Mail_
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 33
-        Item: Brilliant
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 34
-        Item: Kirin_Armor
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 35
-        Item: Elemental_Clothe
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 36
+      - Index: 1
         Item: Valkyrie_Robe
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 37
+      - Index: 2
+        Item: Dark_Triad
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 3
+        Item: Supper_Swimsuit_K
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 4
+        Item: Egir_Armor_K
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 5
         Item: Engineer_Mail
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 38
-        Item: Natural_Cloth
+      - Index: 6
+        Item: Entomologist_Mail
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 39
-        Item: Azure_Dragon_Armor
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 40
+      - Index: 7
         Item: FishingMan_Mail
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 41
+      - Index: 8
+        Item: Regia_Hunting_Mail
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 9
+        Item: Kirin_Armor
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 10
+        Item: Natural_Cloth
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 11
         Item: Orca_Cloth
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 42
-        Item: Holy_Coat
+      - Index: 12
+        Item: Azure_Dragon_Armor
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 43
-        Item: Armor_Of_Flamedragon
+      - Index: 13
+        Item: White_Tiger_Armor
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 44
-        Item: Abyss_Dress
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 45
+      - Index: 14
         Item: Shepherd_Cloth
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 46
+      - Index: 15
+        Item: Elemental_Clothe
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 16
+        Item: Armor_Of_Flamedragon
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 17
+        Item: Abyss_Dress
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 18
+        Item: Aramazd_revelation
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 19
+        Item: EvilDragon_Armor
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 20
+        Item: Triad_God_Mail_J_
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 21
+        Item: Orc_Load_Mail_
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 22
+        Item: lunar_eclipse_Armor_
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 23
+        Item: Drake_Coat
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 24
+        Item: True_Hunting_Mail
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 25
+        Item: Holy_Coat
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 26
+        Item: Striking_Mail
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 27
+        Item: Armor_of_White_Thread
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 28
+        Item: Oceanus_Blessing
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 29
+        Item: Brilliant
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 30
+        Item: Fafnir_Scale_J
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 31
+        Item: Amazing_Grace
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 32
+        Item: Cute_Frog_Raincoat
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 33
         Item: Twinhead_dragon_Mail_J
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 47
-        Item: Themis_Balance
+      - Index: 34
+        Item: Loud_Park
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 48
+      - Index: 35
+        Item: Magical_Cloth
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 36
+        Item: Assault_Suit
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 37
+        Item: Platinum_Arbitrator
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 38
+        Item: Fluffy_Shark_Pajama
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 39
+        Item: Paracelsus_Coat
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 40
+        Item: Imp_Powered_Suit
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 41
+        Item: Four_of_a_kind
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 42
+        Item: Elemental_Possession
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 43
+        Item: Death_Bringer
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 44
         Item: Royal_H_Mail_B
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 45
+        Item: Egirnion_Armor
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
@@ -1779,19 +1767,19 @@ Body:
   - Name: cash_shop_weapon
     Items:
       - Index: 0
-        Item: Metal_Two_Hand_Sword
+        Item: Metal_Dagger
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 1
-        Item: Metal_Lance
+        Item: Metal_Two_Hand_Sword
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 2
-        Item: Metal_Mace
+        Item: Metal_Lance
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
@@ -1803,37 +1791,37 @@ Body:
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 4
-        Item: Metal_Dagger
+        Item: Metal_Mace
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 5
-        Item: Metal_Book
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 6
-        Item: Metal_Staff
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 7
         Item: Metal_Katar
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
+      - Index: 6
+        Item: Metal_Book
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 7
+        Item: Metal_Foxtail
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
       - Index: 8
-        Item: Metal_Bow
+        Item: Metal_Staff
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 9
-        Item: Metal_Foxtail
+        Item: Metal_Bow
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
@@ -1851,493 +1839,493 @@ Body:
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 12
-        Item: IW_B_T_Sword
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 13
-        Item: HB_B_T_Spear
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 14
-        Item: BC_B_Spear
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 15
-        Item: PG_B_Sword
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 16
-        Item: PT_B_Axe
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 17
-        Item: AK_B_Mace
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 18
-        Item: AC_B_Club
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 19
-        Item: HS_T_Sword
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 20
-        Item: RC_B_Katar
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 21
-        Item: CA_B_Katar
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 22
-        Item: TB_B_Bow
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 23
-        Item: MF_B_Dagger
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 24
-        Item: CS_B_Staff
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 25
-        Item: CJ_B_Staff
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 26
-        Item: SB_B_Book
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 27
-        Item: ES_B_Stick
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 28
-        Item: AN_B_Wand
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 29
-        Item: DD_B_Mace
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 30
-        Item: PS_B_Knuckle
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 31
-        Item: CP_B_Knuckle
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 32
-        Item: AS_B_Bow
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 33
-        Item: SB_B_Bow
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 34
-        Item: RS_B_Violin
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 35
-        Item: RS_B_Whip
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 36
-        Item: MV_B_Violin
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 37
-        Item: MV_B_Whip
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 38
-        Item: ML_B_Book
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 39
-        Item: SS_B_Book
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 40
-        Item: EC_B_Staff
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 41
-        Item: ES_B_Staff
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 42
-        Item: FCH_B_Huuma
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 43
-        Item: SN_B_Huuma
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 44
-        Item: GB_B_Fox
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 45
-        Item: SP_B_Fox
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 46
-        Item: DF_B_Revolver
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 47
-        Item: FR_B_Gatling
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 48
-        Item: SP_B_Saber
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 49
-        Item: SI_B_Saber
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 50
         Item: Upg_Dagger
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 51
-        Item: Upg_Lance
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 52
-        Item: Upg_Revolver
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 53
-        Item: Upg_Mace
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 54
-        Item: Upg_Bow
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 55
-        Item: Upg_Book
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 56
-        Item: Upg_Staff
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 57
-        Item: Upg_Katar
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 58
+      - Index: 13
         Item: Upg_Twohand_Sword
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 59
+      - Index: 14
+        Item: Upg_Lance
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 15
         Item: Upg_Two_Handed_Axe
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 60
+      - Index: 16
+        Item: Upg_Mace
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 17
+        Item: Upg_Katar
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 18
+        Item: Upg_Book
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 19
+        Item: Upg_Staff
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 20
+        Item: Upg_Bow
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 21
+        Item: Upg_Revolver
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 22
         Item: Upg_Huuma_Shuriken
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 61
-        Item: Scythe_Of_Ice_Flame
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 62
-        Item: Volcano_Knife
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 63
-        Item: FullForce
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 64
-        Item: Antique_Gatling_Gun
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 65
-        Item: Iron_nail
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 66
+      - Index: 23
         Item: Krishnagar
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 67
-        Item: Rotten_Garden_knife
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 68
-        Item: Military_Law_Book
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 69
-        Item: Jirant_Spear
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 70
-        Item: Triangle_Disaster
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 71
-        Item: Deus_Ex_Machina_JP
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 72
-        Item: Save_The_King
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 73
-        Item: Kings_Double_Edge_A
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 74
-        Item: Rhongomyniad
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 75
-        Item: Piercing_Staff_
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 76
-        Item: Nemesis_
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 77
+      - Index: 24
         Item: Safety_Rod
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 78
+      - Index: 25
+        Item: Iron_nail
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 26
         Item: Spartacus
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 79
+      - Index: 27
+        Item: Volcano_Knife
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 28
+        Item: Nemesis_
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 29
+        Item: Piercing_Staff_
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 30
+        Item: Valkyrie_Knife
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 31
         Item: Valkyrie_Hammer
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 80
-        Item: MeawFoxtail
+      - Index: 32
+        Item: FullForce
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 81
-        Item: Up_MeawFoxtail
+      - Index: 33
+        Item: Military_Law_Book
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 82
-        Item: MeawFoxtail_LT
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 83
-        Item: Undine_Spear_K
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 84
-        Item: Up_Undine_Spear_K
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 85
-        Item: Undine_Spear_K_LT
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 86
+      - Index: 34
         Item: Oriental_Sword
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 87
-        Item: Up_Oriental_Sword
+      - Index: 35
+        Item: Undine_Spear_K
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 88
-        Item: Oriental_Sword_LT
+      - Index: 36
+        Item: Rhongomyniad
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 89
+      - Index: 37
+        Item: Rotten_Garden_knife
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 38
+        Item: Triangle_Disaster
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 39
+        Item: MF_B_Dagger
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 40
+        Item: SI_B_Saber
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 41
+        Item: HS_T_Sword
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 42
+        Item: PG_B_Sword
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 43
+        Item: SP_B_Saber
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 44
+        Item: IW_B_T_Sword
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 45
+        Item: BC_B_Spear
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 46
+        Item: HB_B_T_Spear
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 47
+        Item: PT_B_Axe
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 48
+        Item: AC_B_Club
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 49
+        Item: DD_B_Mace
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 50
+        Item: AK_B_Mace
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 51
+        Item: PS_B_Knuckle
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 52
+        Item: CP_B_Knuckle
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 53
+        Item: RC_B_Katar
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 54
+        Item: CA_B_Katar
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 55
+        Item: SS_B_Book
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 56
+        Item: ML_B_Book
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 57
+        Item: SB_B_Book
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 58
+        Item: ES_B_Staff
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 59
+        Item: AN_B_Wand
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 60
+        Item: EC_B_Staff
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 61
+        Item: SP_B_Fox
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 62
+        Item: GB_B_Fox
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 63
+        Item: ES_B_Stick
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 64
+        Item: CS_B_Staff
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 65
+        Item: CJ_B_Staff
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 66
+        Item: AS_B_Bow
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 67
+        Item: SB_B_Bow
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 68
+        Item: TB_B_Bow
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 69
+        Item: RS_B_Violin
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 70
+        Item: MV_B_Violin
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 71
+        Item: RS_B_Whip
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 72
+        Item: MV_B_Whip
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 73
+        Item: DF_B_Revolver
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 74
+        Item: FR_B_Gatling
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 75
+        Item: SN_B_Huuma
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 76
+        Item: FCH_B_Huuma
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 77
         Item: Light_Blade
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 90
+      - Index: 78
+        Item: Save_The_King
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 79
+        Item: MeawFoxtail
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 80
+        Item: Deus_Ex_Machina_JP
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 81
+        Item: Antique_Gatling_Gun
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 82
+        Item: Kings_Double_Edge_A
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 83
+        Item: Scythe_Of_Ice_Flame
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 84
+        Item: Jirant_Spear
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 85
         Item: Up_Light_Blade
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 91
+      - Index: 86
+        Item: Up_Oriental_Sword
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 87
+        Item: Up_Undine_Spear_K
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 88
+        Item: Up_MeawFoxtail
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 89
         Item: Light_Blade_LT
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
+      - Index: 90
+        Item: Oriental_Sword_LT
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 91
+        Item: Undine_Spear_K_LT
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
       - Index: 92
-        Item: Darkness_Foxtail_Model
+        Item: MeawFoxtail_LT
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 93
-        Item: Valkyrie_Knife
+        Item: Darkness_Foxtail_Model
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
@@ -2357,79 +2345,79 @@ Body:
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 2
-        Item: Illusion_Shield_A
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 3
-        Item: Illusion_Shield_B
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 4
-        Item: Imuke_Upper_Shield
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 5
-        Item: Shield_Of_Phoenix
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 6
-        Item: Striking_Armguard
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 7
-        Item: Symbol_Of_Eden
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 8
-        Item: Spenta_Armaiti
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 9
-        Item: White_Gold_Shield
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 10
         Item: Solomon_Key
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 11
+      - Index: 3
         Item: Bunker_Shield
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 12
-        Item: Lapine_Shield
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 13
+      - Index: 4
         Item: Anemos_Shield
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 14
+      - Index: 5
+        Item: Lapine_Shield
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 6
+        Item: Imuke_Upper_Shield
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 7
+        Item: White_Gold_Shield
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 8
+        Item: Illusion_Shield_B
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 9
+        Item: Illusion_Shield_A
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 10
+        Item: Striking_Armguard
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 11
+        Item: Symbol_Of_Eden
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 12
+        Item: Shield_Of_Phoenix
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 13
         Item: Guardian_Shield_TH
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 14
+        Item: Spenta_Armaiti
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
@@ -2437,259 +2425,259 @@ Body:
   - Name: cash_shop_shoes
     Items:
       - Index: 0
-        Item: Fluffy_DandelionShoes_J
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 1
-        Item: Regia_Hunting_Boots
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 2
-        Item: True_Hunting_Boots
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 3
-        Item: Egir_Shoes_K
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 4
-        Item: Egirnion_Shoes
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 5
-        Item: Peuz_Greave
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 6
-        Item: Moaning_of_EvilSpirits
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 7
-        Item: Mid_Knight_Shoes
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 8
-        Item: Military_Boots_IL
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 9
-        Item: FrontiaBoots
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 10
-        Item: Mechanic_Shoes_
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 11
-        Item: Gardener_Shoes_
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 12
-        Item: Peep_Toe_Sandals
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 13
-        Item: Sniping_Shoes_J
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 14
-        Item: Shoes_Of_Exorcism_
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 15
-        Item: DragonTrainer_Shoes_
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 16
-        Item: Rune_Greave_JP
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 17
-        Item: Gravekeepr_Shoes
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 18
-        Item: Striking_Shoes
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 19
-        Item: Scaraba_High_Heels
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 21
-        Item: Flow_Shoes
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 22
-        Item: Fallen_Angel_Shoes_
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 23
-        Item: Applause_Sandal_
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 24
-        Item: Fifth_Element
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 25
-        Item: Prana_Boots
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 26
-        Item: Mamaragan
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 27
-        Item: Chaser_Shoes_
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 28
-        Item: Chic_Silent_Shoes
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 29
-        Item: Authority_Sandals
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 30
-        Item: Anony_Sm_Shoes
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 31
-        Item: KenZen_Ichinyo
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 32
-        Item: Hollow_Shoes
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 33
-        Item: Twinhead_dragon_Boots
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 34
-        Item: Shoes_Of_Judex_
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 35
-        Item: Space_shoes_JP
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 36
-        Item: Talaria_Shoes
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 37
-        Item: Excelion_Leg
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 38
-        Item: Fisherman_Shoes
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 39
-        Item: Demonist_Shoes
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 40
-        Item: Enforcer_Shoes
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 41
-        Item: Shoes_Of_Servival
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 42
         Item: Assassin_Shoes
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 43
+      - Index: 1
+        Item: Fisherman_Shoes
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 2
+        Item: Gravekeepr_Shoes
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 3
+        Item: DragonTrainer_Shoes_
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 4
+        Item: Fallen_Angel_Shoes_
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 5
+        Item: Gardener_Shoes_
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 6
+        Item: Mechanic_Shoes_
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 7
+        Item: Shoes_Of_Exorcism_
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 8
+        Item: Egir_Shoes_K
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 9
+        Item: Regia_Hunting_Boots
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 10
+        Item: Talaria_Shoes
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 11
+        Item: Scaraba_High_Heels
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 12
+        Item: Flow_Shoes
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 13
+        Item: Applause_Sandal_
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 14
+        Item: Anony_Sm_Shoes
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 15
+        Item: Space_shoes_JP
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 16
+        Item: Hollow_Shoes
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 17
+        Item: Moaning_of_EvilSpirits
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 18
+        Item: Excelion_Leg
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 19
+        Item: Peuz_Greave
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 20
+        Item: True_Hunting_Boots
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 21
+        Item: Enforcer_Shoes
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 22
+        Item: Demonist_Shoes
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 23
+        Item: FrontiaBoots
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 24
+        Item: Chic_Silent_Shoes
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 25
+        Item: Striking_Shoes
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 26
+        Item: Peep_Toe_Sandals
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 27
+        Item: Mamaragan
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 28
+        Item: Chaser_Shoes_
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 29
+        Item: Prana_Boots
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 30
         Item: Imperial_Boots
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 31
+        Item: Shoes_Of_Servival
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 32
+        Item: Shoes_Of_Judex_
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 33
+        Item: Sniping_Shoes_J
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 34
+        Item: Authority_Sandals
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 35
+        Item: Military_Boots_IL
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 36
+        Item: Fluffy_DandelionShoes_J
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 37
+        Item: Twinhead_dragon_Boots
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 38
+        Item: Rune_Greave_JP
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 39
+        Item: Fifth_Element
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 40
+        Item: Mid_Knight_Shoes
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 41
+        Item: Egirnion_Shoes
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 42
+        Item: KenZen_Ichinyo
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
@@ -2697,511 +2685,511 @@ Body:
   - Name: cash_shop_accessory
     Items:
       - Index: 0
-        Item: Glove_Of_Archer
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 1
         Item: Thanatos_Pendant
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 2
-        Item: Glittering_Cat_Choker
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 3
-        Item: Old_DetachmentsRing_J
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 4
-        Item: True_Hunting_Ring1
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 5
-        Item: True_Hunting_Ring2
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 6
-        Item: Egir_Necklace_K
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 7
-        Item: Egir_Ring_K
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 8
-        Item: Egirnion_Necklace
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 9
-        Item: Egirnion_Ring
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 10
-        Item: Record_Merchant_TH
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 11
-        Item: ChemicalGlove
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 12
-        Item: Fenrir_Chain
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 13
-        Item: Verus_Core
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 14
-        Item: Angel_Egg
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 15
-        Item: Glove_Of_Smith
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 16
-        Item: Giant_Protection
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 17
-        Item: Half_Megin
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 18
-        Item: Magingiorde
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 19
+      - Index: 1
         Item: Sagittarius_Ring_J
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 20
-        Item: StormStone
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 21
-        Item: Time_Thief_Earring
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 22
-        Item: Sixth_Sense_Ring
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 23
-        Item: Devil_Ring
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 24
-        Item: Ring_Of_Nature
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 25
-        Item: Ring_Of_Hunter
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 26
-        Item: Themis_Balance
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 27
-        Item: Scarf_Of_Rebellion
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 28
-        Item: Dark_Ring
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 29
-        Item: RingOfDevil
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 30
-        Item: Valkyrie_Drop
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 31
-        Item: Fallen_Monk_Rosary
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 32
-        Item: King_of_Spirit_Ring
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 33
-        Item: Anulus_Ira
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 34
-        Item: Ring_Of_Ceryneian
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 35
-        Item: Paracelsus_Glove
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 36
-        Item: Jasper_Ring
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 37
-        Item: Skul_Ring_C_Box
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 38
-        Item: Skull_Ring
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 39
-        Item: Water_Crystal_Stone
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 40
-        Item: RingOfAdoramus
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 41
-        Item: Shadow_Ring
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 42
-        Item: SkynetBlowRing
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 43
-        Item: Military_Glove
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 44
-        Item: Demon_Wing
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 45
-        Item: Ring_Of_Phoenix
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 46
-        Item: Traveler_Ring
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 47
-        Item: Memento_Mori
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 48
-        Item: Metal_Pick
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 49
-        Item: Paradise_Lost
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 50
-        Item: YSF01_Ring
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 51
-        Item: Geffenia_Magictool_Ice
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 52
-        Item: Ring_of_SilverClaw
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 53
-        Item: Copy_Book_Concen
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 54
-        Item: Establish
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 56
-        Item: Ring_Of_The_Abyss_King
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 57
-        Item: Illegal_Tip
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 58
-        Item: Dimension_L_Stone
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 59
-        Item: Into_The_Abyss
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 60
-        Item: Noblesse_oblige
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 61
-        Item: Ring_Of_Storm
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 62
-        Item: RingofVenus
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 64
-        Item: Chemical_R_Glove
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 65
-        Item: Palace_Ring
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 66
-        Item: Elemental_Jewel
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 67
-        Item: Ring_of_Pazuzu
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 68
-        Item: Gyges_Ring
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 69
-        Item: Sapphire_Wrist
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 70
-        Item: Emerald_Earring
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 71
-        Item: Bison_Horn
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 72
-        Item: VesperGear4
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 73
+      - Index: 2
         Item: Vesper_Core04_
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 74
-        Item: VesperGear2
+      - Index: 3
+        Item: Angel_Egg
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 75
+      - Index: 4
+        Item: Giant_Protection
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 5
+        Item: Fallen_Monk_Rosary
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 6
         Item: Magical_Ring
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 76
-        Item: ArchPriest_Glove
+      - Index: 7
+        Item: ChemicalGlove
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 77
-        Item: Imperial_Ring
+      - Index: 8
+        Item: Shadow_Ring
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 78
-        Item: Imperial_Glove
+      - Index: 9
+        Item: Water_Crystal_Stone
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 79
+      - Index: 10
+        Item: Egir_Ring_K
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 11
+        Item: Egir_Necklace_K
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 12
+        Item: Half_Megin
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 13
         Item: Assassin_Acc
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 80
-        Item: Luminous_Blue_Stone
+      - Index: 14
+        Item: Imperial_Ring
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 81
+      - Index: 15
+        Item: True_Hunting_Ring2
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 16
+        Item: True_Hunting_Ring1
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 17
+        Item: Gyges_Ring
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 18
+        Item: Sapphire_Wrist
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 19
+        Item: King_of_Spirit_Ring
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 20
+        Item: Emerald_Earring
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 21
+        Item: Glove_Of_Archer
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 22
+        Item: Demon_Wing
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 23
+        Item: Copy_Book_Concen
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 24
+        Item: Verus_Core
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 25
+        Item: Glove_Of_Smith
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 26
+        Item: Bison_Horn
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 27
+        Item: VesperGear4
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 28
+        Item: VesperGear2
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 29
+        Item: ArchPriest_Glove
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 30
         Item: Matagi_Swordaxe
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 82
-        Item: Tip_Of_Thief_Vol1
+      - Index: 31
+        Item: StormStone
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 83
-        Item: Twin_Dragon_Ring_TH
+      - Index: 32
+        Item: Luminous_Blue_Stone
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 84
+      - Index: 33
+        Item: Magingiorde
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 34
+        Item: Skul_Ring_C_Box
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 35
+        Item: Old_DetachmentsRing_J
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 36
         Item: LowSaurelCharm
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 85
+      - Index: 37
+        Item: RingOfDevil
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 38
+        Item: Time_Thief_Earring
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 39
+        Item: Fenrir_Chain
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 40
+        Item: Imperial_Glove
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 41
+        Item: Record_Merchant_TH
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 42
+        Item: Tip_Of_Thief_Vol1
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 43
+        Item: Palace_Ring
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 44
+        Item: Illegal_Tip
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 45
+        Item: Noblesse_oblige
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 46
+        Item: Paradise_Lost
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 47
+        Item: Traveler_Ring
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 48
+        Item: Memento_Mori
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 49
+        Item: Scarf_Of_Rebellion
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 50
+        Item: Glittering_Cat_Choker
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 51
+        Item: Twin_Dragon_Ring_TH
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 52
+        Item: Devil_Ring
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 53
+        Item: Jasper_Ring
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 54
+        Item: Metal_Pick
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 55
+        Item: Paracelsus_Glove
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 56
+        Item: Themis_Balance
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 57
+        Item: SkynetBlowRing
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 58
+        Item: Sixth_Sense_Ring
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 59
+        Item: Skull_Ring
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 60
+        Item: Ring_Of_Nature
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 61
+        Item: Ring_of_SilverClaw
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 62
+        Item: Ring_Of_Hunter
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 63
+        Item: Ring_Of_Storm
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 64
+        Item: Ring_Of_Phoenix
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 65
+        Item: Ring_of_Pazuzu
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 66
+        Item: Ring_Of_Ceryneian
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 67
+        Item: RingofVenus
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 68
+        Item: Dimension_L_Stone
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 69
+        Item: Anulus_Ira
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 70
+        Item: Military_Glove
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 71
+        Item: YSF01_Ring
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 72
+        Item: RingOfAdoramus
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 73
+        Item: Valkyrie_Drop
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 74
+        Item: Dark_Ring
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 75
+        Item: Geffenia_Magictool_Ice
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 76
+        Item: Ring_Of_The_Abyss_King
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 77
         Item: MiddleSaurelCharm
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 86
+      - Index: 78
+        Item: Egirnion_Ring
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 79
+        Item: Egirnion_Necklace
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 80
         Item: HigherSaurelCharm
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 81
+        Item: Into_The_Abyss
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 82
+        Item: Elemental_Jewel
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 83
+        Item: Chemical_R_Glove
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 84
+        Item: Establish
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
@@ -3239,79 +3227,79 @@ Body:
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 5
-        Item: S_RK_B_Weapon
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 6
-        Item: S_LG_B_Weapon
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 7
-        Item: S_NC_B_Weapon
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 8
-        Item: S_GN_B_Weapon
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 9
-        Item: S_GC_B_Weapon
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 10
-        Item: S_SC_B_Weapon
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 11
-        Item: S_WL_B_Weapon
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 12
-        Item: S_SO_B_Weapon
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 13
         Item: S_AB_B_Weapon
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 14
-        Item: S_SR_B_Weapon
+      - Index: 6
+        Item: S_GN_B_Weapon
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 15
-        Item: S_RA_B_Weapon
+      - Index: 7
+        Item: S_GC_B_Weapon
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 16
+      - Index: 8
+        Item: S_KO_Weapon
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 9
+        Item: S_NC_B_Weapon
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 10
         Item: S_WM_B_Weapon
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
+      - Index: 11
+        Item: S_RA_B_Weapon
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 12
+        Item: S_RL_Weapon
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 13
+        Item: S_LG_B_Weapon
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 14
+        Item: S_RK_B_Weapon
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 15
+        Item: S_SC_B_Weapon
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 16
+        Item: S_SO_B_Weapon
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
       - Index: 17
-        Item: S_SU_Weapon
+        Item: S_SP_Weapon
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
@@ -3323,25 +3311,25 @@ Body:
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 19
-        Item: S_KO_Weapon
+        Item: S_SU_Weapon
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 20
-        Item: S_RL_Weapon
+        Item: S_NV_Weapon
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 21
-        Item: S_SP_Weapon
+        Item: S_SR_B_Weapon
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 22
-        Item: S_NV_Weapon
+        Item: S_WL_B_Weapon
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
@@ -3353,103 +3341,103 @@ Body:
             Item: Espantaviejas_ticket
             Amount: 30
       - Index: 24
-        Item: S_Doram_Cube
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 80
-      - Index: 25
-        Item: S_Mechanic_Cube
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 60
-      - Index: 26
-        Item: S_Soul_Reaper_Cube
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 40
-      - Index: 27
         Item: S_Catnip_Cube
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 30
-      - Index: 28
-        Item: S_RoyalGuard_Cube
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 60
-      - Index: 29
-        Item: S_RuneKnight_Cube
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 60
-      - Index: 30
-        Item: S_Silvervine_Cube
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 30
-      - Index: 31
-        Item: S_Sonic_Cube
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 30
-      - Index: 32
-        Item: S_Ignition_Cube
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 30
-      - Index: 33
+      - Index: 25
         Item: S_W_Breath_Cube
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 30
-      - Index: 34
+      - Index: 26
         Item: S_F_Breath_Cube
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 30
-      - Index: 35
+      - Index: 27
         Item: S_Genesis_Cube
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 30
-      - Index: 36
+      - Index: 28
+        Item: S_Ignition_Cube
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 30
+      - Index: 29
+        Item: S_Silvervine_Cube
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 30
+      - Index: 30
+        Item: S_Sonic_Cube
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 30
+      - Index: 31
         Item: S_Banish_Cannon_Cube
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 30
-      - Index: 37
-        Item: S_SH_Shoes
+      - Index: 32
+        Item: S_Soul_Reaper_Cube
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 38
+            Amount: 40
+      - Index: 33
+        Item: S_Mechanic_Cube
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 60
+      - Index: 34
+        Item: S_RoyalGuard_Cube
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 60
+      - Index: 35
+        Item: S_RuneKnight_Cube
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 60
+      - Index: 36
+        Item: S_Doram_Cube
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 80
+      - Index: 37
         Item: S_SH_Armor
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
+      - Index: 38
+        Item: S_SH_Shoes
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
       - Index: 39
-        Item: S_SH_Pendant
+        Item: S_SH_Earring
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 40
-        Item: S_SH_Earring
+        Item: S_SH_Pendant
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
@@ -3469,379 +3457,385 @@ Body:
   - Name: cash_shop_costume
     Items:
       - Index: 0
-        Item: C_Reginleif_Hairband
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 1
-        Item: Little_Golden_Wing
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 2
-        Item: C_Master_Cat
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 3
-        Item: C_Dullahan_Mask
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 4
-        Item: C_OneEyedJack
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 5
-        Item: C_Silk_Of_Soul
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 6
-        Item: C_Jakk
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 7
-        Item: C_Jjakk
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 8
-        Item: C_Midgarts_Glory
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 9
-        Item: C_White_Bird_Rose
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 10
-        Item: C_Pierced_Apple
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 11
-        Item: C_Slurp_Slurp_Hat
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 12
-        Item: C_Memory_Of_Noodle
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 13
-        Item: C_Small_ocean
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 14
-        Item: C_Starfish_Headband
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 15
-        Item: C_Sailor_Hat
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 16
-        Item: C_Forceps_Hairpin
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 17
-        Item: C_Iceflake_Hat
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 18
-        Item: C_Gelato_Hat
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 19
-        Item: C_Fan_Of_Summer
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 20
-        Item: C_Wing_Of_Spider
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 21
-        Item: C_L_Magestic_Goat
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 22
-        Item: C_Vanilmirth_Hat
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 23
-        Item: C_Lif_Doll_Hat
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 24
         Item: C_Amistr_Cap
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 25
-        Item: C_Filir_Hat
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 26
-        Item: C_Neko_Mimi_Kafra
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 27
-        Item: C_Harvest_Festa_Hat
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 28
-        Item: C_Jasper_Crest
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 29
-        Item: C_Black_Musang_Hat
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 30
-        Item: C_Royalguard_Necklace
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 31
-        Item: C_Rune_Helm
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 32
-        Item: C_Rainbow_Star
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 33
-        Item: C_FlyingGalapago
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 34
-        Item: C_Wild_Poring_Rider
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 35
-        Item: C_Vassalage_Necklace
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 36
-        Item: C_Faceworm_Egg_Shell
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 37
-        Item: C_Royal_Mantle
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 38
-        Item: C_Luwmin_Ice
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 39
-        Item: C_Exa_Goat_Cap
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 40
-        Item: C_Man_Medal
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 41
-        Item: C_GodOfWinds_Fan
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 42
-        Item: C_Striking_Mikoshi
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 43
-        Item: C_Striking_hat
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 44
-        Item: C_Imperial_Glory
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 45
-        Item: C_QueenAnzRevenge
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 46
-        Item: C_Red_Baby_Dragon
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 47
-        Item: C_Northern_Cross
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 48
-        Item: C_Br_Twin_Ribbon
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 49
-        Item: C_LittleGarden
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 50
+      - Index: 1
         Item: C_Astro_Circle
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 51
-        Item: C_Thornbush_Hairband
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 52
-        Item: C_There_Is_Something_JP
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 53
-        Item: C_Red_Cherry_Blossom
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 54
-        Item: C_NostalgiaCherry
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 55
-        Item: C_Mob_Scarf
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 56
-        Item: C_Yellow_Scarf
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 57
+      - Index: 2
         Item: C_Black_Cat_Ears_Beret
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 58
-        Item: C_Lord_of_Royals
+      - Index: 3
+        Item: C_Black_Musang_Hat
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 59
+      - Index: 4
+        Item: C_Br_Twin_Ribbon
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 5
+        Item: C_Exa_Goat_Cap
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 6
+        Item: C_Faceworm_Egg_Shell
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 7
+        Item: C_Filir_Hat
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 8
+        Item: C_Gelato_Hat
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 9
+        Item: C_Harvest_Festa_Hat
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 10
+        Item: C_Jjakk
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 11
+        Item: C_Jasper_Crest
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 12
+        Item: C_Lif_Doll_Hat
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 13
+        Item: C_L_Magestic_Goat
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 14
+        Item: C_Man_Medal
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 15
+        Item: C_Memory_Of_Noodle
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 16
+        Item: C_Neko_Mimi_Kafra
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 17
+        Item: C_Forceps_Hairpin
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 18
+        Item: C_Northern_Cross
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 19
+        Item: C_NostalgiaCherry
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 20
+        Item: C_QueenAnzRevenge
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 21
+        Item: C_Red_Baby_Dragon
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 22
+        Item: C_Rune_Helm
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 23
+        Item: C_Midgarts_Glory
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 24
+        Item: C_Sailor_Hat
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 25
+        Item: C_Slurp_Slurp_Hat
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 26
+        Item: C_Small_ocean
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 27
+        Item: C_Iceflake_Hat
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 28
+        Item: C_Squirrel_Ear_Hat
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 29
+        Item: C_Starfish_Headband
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 30
+        Item: C_Striking_hat
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 31
+        Item: C_There_Is_Something_JP
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 32
+        Item: C_Thornbush_Hairband
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 33
+        Item: C_Vanilmirth_Hat
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 34
+        Item: C_White_Bird_Rose
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 35
+        Item: C_Wild_Poring_Rider
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 36
         Item: C_Diving_Goggles
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 60
+      - Index: 37
         Item: C_Heavenly_Order
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
-      - Index: 62
+      - Index: 38
+        Item: C_Little_Abyss_Dragon
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 39
+        Item: C_LittleGarden
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 40
+        Item: C_Morocc_Kid_Servant
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 41
+        Item: C_Rainbow_Star
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 42
+        Item: Little_Golden_Wing
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 43
+        Item: C_Silk_Of_Soul
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 44
+        Item: C_Vassalage_Necklace
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 45
+        Item: C_YinYang_Earring
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 46
         Item: C_YinYang_Earring_Y
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
+      - Index: 47
+        Item: C_Red_Cherry_Blossom
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 48
+        Item: C_Dullahan_Mask
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 49
+        Item: C_Luwmin_Ice
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 50
+        Item: C_FlyingGalapago
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 51
+        Item: C_Imperial_Glory
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 52
+        Item: C_Lord_of_Royals
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 53
+        Item: C_Fan_Of_Summer
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 54
+        Item: C_OneEyedJack
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 55
+        Item: C_Royalguard_Necklace
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 56
+        Item: C_Royal_Mantle
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 57
+        Item: C_Mob_Scarf
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 58
+        Item: C_GodOfWinds_Fan
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 59
+        Item: C_Yellow_Scarf
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 60
+        Item: C_Reginleif_Hairband
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 61
+        Item: C_Jakk
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
+      - Index: 62
+        Item: C_Master_Cat
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 10
       - Index: 63
-        Item: C_YinYang_Earring
+        Item: C_Divine_Phoenix
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
@@ -3853,25 +3847,19 @@ Body:
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 65
-        Item: C_Divine_Phoenix
+        Item: C_Wing_Of_Spider
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 66
-        Item: C_Squirrel_Ear_Hat
+        Item: C_Striking_Mikoshi
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 67
-        Item: C_Little_Abyss_Dragon
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 10
-      - Index: 68
-        Item: C_Morocc_Kid_Servant
+        Item: C_Pierced_Apple
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
@@ -3879,25 +3867,25 @@ Body:
   - Name: cash_shop_taming
     Items:
       - Index: 0
-        Item: Gril's_Naivety
+        Item: "Gril's_Naivety"
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 1
       - Index: 1
-        Item: Ball_Mask
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 1
-      - Index: 2
         Item: Very_Red_Juice
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 1
-      - Index: 3
+      - Index: 2
         Item: Fashionable_Glasses
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 1
+      - Index: 3
+        Item: Ball_Mask
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
@@ -3905,137 +3893,137 @@ Body:
   - Name: cash_shop_gacha
     Items:
       - Index: 0
-        Item: RoyalGuard_S_Cube
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 1
-      - Index: 1
-        Item: Skill_Shadow_Cube
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 1
-      - Index: 2
         Item: All_Shadow_Cube
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 1
-      - Index: 3
-        Item: Main_Lucky_Box
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 1
-      - Index: 4
-        Item: Shadow_Cube_Shield
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 1
-      - Index: 5
-        Item: Shadow_Cube
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 1
-      - Index: 6
-        Item: Cloaking_Shadow_Box
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 1
-      - Index: 7
+      - Index: 1
         Item: Class_Shadow_Cube
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 1
-      - Index: 8
+      - Index: 2
         Item: Class_Shadow_SU_Cube
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 1
-      - Index: 9
-        Item: StarSoul_Scroll
+      - Index: 3
+        Item: Cloaking_Shadow_Box
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 1
-      - Index: 10
+      - Index: 4
+        Item: Shadow_Cube
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 1
+      - Index: 5
+        Item: Shadow_Cube_Shield
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 1
+      - Index: 6
+        Item: Skill_Shadow_Cube
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 1
+      - Index: 7
         Item: 2015_Special_Scroll
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 1
-      - Index: 11
+      - Index: 8
         Item: 2016_Special_Scroll
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 1
-      - Index: 12
-        Item: Squad_Prize
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 1
-      - Index: 13
-        Item: Boitata_Scroll
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 1
-      - Index: 14
-        Item: Hallo_Scroll
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 1
-      - Index: 15
-        Item: Wind_Type_Scroll
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 1
-      - Index: 16
-        Item: Patron_Scroll
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 1
-      - Index: 17
-        Item: Ox_Tail_Scroll
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 1
-      - Index: 18
-        Item: Pet_Egg_Scroll7
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 1
-      - Index: 19
+      - Index: 9
         Item: Bi_Hwang_Scroll
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 1
+      - Index: 10
+        Item: Boitata_Scroll
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 1
+      - Index: 11
+        Item: Hallo_Scroll
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 1
+      - Index: 12
+        Item: Ox_Tail_Scroll
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 1
+      - Index: 13
+        Item: Patron_Scroll
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 1
+      - Index: 14
+        Item: Pet_Egg_Scroll7
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 1
+      - Index: 15
+        Item: StarSoul_Scroll
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 1
+      - Index: 16
+        Item: Wind_Type_Scroll
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 1
+      - Index: 17
+        Item: Squad_Prize
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 1
+      - Index: 18
+        Item: Main_Lucky_Box
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 1
+      - Index: 19
+        Item: OS_Helm_Box
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 1
       - Index: 20
-        Item: F_Vigorgra_Package1
+        Item: RoyalGuard_S_Cube
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
-            Amount: 30
+            Amount: 1
       - Index: 21
-        Item: F_Vigorgra_Package2
+        Item: Royal_Secret_Box
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
-            Amount: 30
+            Amount: 1
       - Index: 22
         Item: GoldenTreasureBox
         RequiredItems:
@@ -4043,45 +4031,45 @@ Body:
             Item: Espantaviejas_ticket
             Amount: 10
       - Index: 23
-        Item: OS_Helm_Box
+        Item: F_Vigorgra_Package1
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
-            Amount: 1
+            Amount: 30
       - Index: 24
-        Item: Royal_Secret_Box
+        Item: F_Vigorgra_Package2
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
-            Amount: 1
+            Amount: 30
   - Name: cash_shop_card
     Items:
       - Index: 0
-        Item: Beta_Scissore_Ng_Card
-        RequiredItems:
-          - Index: 0
-            Item: Espantaviejas_ticket
-            Amount: 5
-      - Index: 1
         Item: aegis_300602
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 5
+      - Index: 1
+        Item: MD_Airboat_Card5
+        RequiredItems:
+          - Index: 0
+            Item: Espantaviejas_ticket
+            Amount: 5
       - Index: 2
-        Item: Yordos_Inve_Card
+        Item: Beta_Scissore_Ng_Card
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 5
       - Index: 3
-        Item: Yortus_Conjur_Card
+        Item: Yortus_Bishop_Card
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 5
       - Index: 4
-        Item: Yordos_Judge_Card
+        Item: Yortus_Conjur_Card
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
@@ -4093,13 +4081,13 @@ Body:
             Item: Espantaviejas_ticket
             Amount: 5
       - Index: 6
-        Item: Yortus_Bishop_Card
+        Item: Yordos_Inve_Card
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
             Amount: 5
       - Index: 7
-        Item: MD_Airboat_Card5
+        Item: Yordos_Judge_Card
         RequiredItems:
           - Index: 0
             Item: Espantaviejas_ticket
