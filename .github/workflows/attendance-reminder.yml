@@ -1,0 +1,31 @@
+name: Attendance Check Reminder
+
+on:
+  schedule:
+    # Runs every year on December 18 at 14:00 UTC (09:00 EST)
+    - cron: '0 14 18 12 *'
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+jobs:
+  remind:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Create attendance update reminder issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          YEAR=$(date -u +%Y)
+          BODY=$(printf '%s\n' \
+            "Annual reminder to review and extend the server attendance check configuration:" \
+            "" \
+            "- [ ] Extend the monthly periods in \`db/import/attendance.yml\` (currently populated through \`2028-12-31\`)." \
+            "- [ ] Update the 20-day reward pool if rotating rewards (and sync client \`CheckAttendance.lub\` if rewards change)." \
+            "- [ ] Pull changes onto the GCP VM and run \`@reloadattendancedb\` in-game (or \`admin:@reloadattendancedb\` on the \`map-server\` console).")
+          gh issue create \
+            --assignee "${{ github.repository_owner }}" \
+            --title "Reminder: Update attendance check periods ($YEAR)" \
+            --body "$BODY"
